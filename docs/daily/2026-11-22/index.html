@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日情報 — 2026-11-22</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F3EEE1; --paper-dark: #EAE3D0; --ink: #201D18; --ink-soft: #4A453C;
+    --rule: #C9BFA5; --accent: #7A2A28; --accent-soft: #9C6B4E;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background: var(--paper-dark); color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif; -webkit-font-smoothing:antialiased; }
+  .sheet{ max-width: 900px; margin: 0 auto; background: var(--paper);
+    padding: 40px 48px 60px; box-shadow: 0 0 40px rgba(0,0,0,0.08); }
+
+  .masthead{ text-align:center; padding-bottom: 18px; }
+  .masthead .eyebrow-line{ display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; letter-spacing:0.08em; color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 14px; }
+  .masthead h1{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 54px;
+    letter-spacing: 0.02em; margin: 4px 0 6px; line-height:1; }
+  .masthead .subtitle{ font-style: italic; color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  .masthead .rules{ border: none; border-top: 3px solid var(--ink); margin: 0 0 3px; }
+  .masthead .rules.thin{ border-top: 1px solid var(--ink); margin-bottom: 0; }
+
+  .brief-box{ margin: 26px 0 34px; padding: 20px 24px;
+    border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--paper-dark); }
+  .brief-box .label{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 13px;
+    letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+  .brief-box p{ font-size: 17px; line-height:1.75; margin:0; }
+  .brief-box p::first-letter{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 46px;
+    float:left; line-height:0.8; padding-right:8px; padding-top:4px; color: var(--accent); }
+
+  .frontpage-label{ display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .frontpage-label h2{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 16px;
+    letter-spacing:0.1em; margin:0; color: var(--ink); }
+  .frontpage-label .line{ flex:1; border-top: 2px solid var(--ink); }
+  .frontpage-label .sub{ font-size:11.5px; color:var(--ink-soft); font-style:italic; white-space:nowrap; }
+
+  .top3-block{ padding-bottom: 24px; margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+  .top3-block:last-of-type{ border-bottom: 3px double var(--ink); margin-bottom: 36px; }
+  .pill-tag{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.02em;
+    color:#fff; background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 8px; }
+  .top3-block h2{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 24px; line-height:1.4; letter-spacing:0.01em; margin: 0 0 10px; }
+  .top3-block .score{ display:inline-block; font-size:12px; color:var(--ink-soft);
+    border:1px solid var(--rule); padding:2px 8px; margin-bottom: 12px; }
+  .top3-block p{ font-size:15px; line-height:1.75; margin: 0 0 10px; }
+  .top3-block .highlight{ font-size:15px; line-height:1.7; padding-left:14px;
+    border-left: 3px solid var(--accent-soft); color: var(--ink); margin-bottom:12px; }
+  .top3-block .highlight b{ color:var(--accent); font-style:normal; }
+  .top3-block .extra b{ font-weight:600; color: var(--accent); }
+  .top3-block .sources-line{ font-size:12px; color:var(--ink-soft); margin-top:6px; }
+  .sources-line a, .article .meta a{
+    color: var(--accent-soft); text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
+  }
+  .sources-line a:hover, .article .meta a:hover{ color: var(--accent); border-bottom-style: solid; }
+
+  .body-label{ text-align:center; margin: 6px 0 30px; }
+  .body-label span{ font-size:11px; letter-spacing:0.2em; color:var(--ink-soft);
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding: 4px 0; display:block; }
+
+  .category-block{ margin-bottom: 46px; }
+  .section-head{ background: var(--ink); color: var(--paper); padding: 11px 18px; margin-bottom: 20px; }
+  .section-head h2{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 20px;
+    letter-spacing: 0.1em; margin:0; }
+
+  .article-columns{ column-count: 2; column-gap: 34px; column-rule: 1px solid var(--rule); }
+  .article{ break-inside: avoid; margin-bottom: 20px; }
+  .article summary{ list-style:none; cursor:pointer; position:relative; padding-right:22px; }
+  .article summary::-webkit-details-marker{ display:none; }
+  .article summary::after{ content:"展開 ＋"; position:absolute; right:0; top:2px;
+    font-size:11px; color:var(--accent); white-space:nowrap; }
+  .article[open] summary::after{ content:"收合 －"; }
+  .article h3{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 16px; line-height:1.5; letter-spacing:0.01em; margin: 0 22px 5px 0; }
+  .article .meta{ font-size: 11px; color: var(--ink-soft); margin-bottom: 7px; }
+  .article summary p{ font-size: 13.5px; line-height:1.6; margin: 0 0 10px; color: var(--ink-soft); }
+  .article .expand-body{ margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+  .article .expand-body p{ font-size: 13.5px; line-height:1.65; margin: 0 0 8px; }
+  .article .expand-body b{ color: var(--accent); font-weight:600; }
+  .article .keywords{ font-size:11.5px; color:var(--ink-soft); margin-top:6px; }
+
+  .colophon{ margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--ink);
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--ink-soft); }
+
+  @media (max-width: 720px){
+    .sheet{ padding: 26px 20px 40px; } .masthead h1{ font-size: 38px; }
+    .article-columns{ column-count:1; } .colophon{ flex-direction:column; gap:4px; }
+    .frontpage-label .sub{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="eyebrow-line">
+      <span>第 001 期</span>
+      <span>PERSONAL DAILY INTELLIGENCE(每日情報)</span>
+      <span>2026年11月22日 星期日</span>
+    </div>
+    <h1>每日情報</h1>
+    <div class="subtitle">今天分析 189 則資訊，篩出 13 則值得你注意 · 預估閱讀時間 6 分鐘</div>
+    <hr class="rules"><hr class="rules thin">
+  </div>
+
+  <div class="brief-box">
+    <div class="label">今日三十秒</div>
+    <p>今日財經焦點聚焦台股震盪與輝達風暴。美國期中選舉變數加上聯準會年底恐再升息的隱憂，引發外資撤退與市場恐慌，財經專家謝金河深入解析了這波劇震與AI產業鏈後續走勢。同時，美國財長宣布將針對輝達銷售過程展開調查，釐清是否有不當情事，為AI發展投下變數。不過，法人指出，儘管短期波動劇烈，台灣半導體與AI的核心成長趨勢尚未反轉，後續發展仍待持續觀察。</p>
+  </div>
+
+  
+  <div class="frontpage-label">
+    <h2>頭版精選</h2>
+    <div class="line"></div>
+    <span class="sub">跨類別綜合評選，不重複出現於下方分類區塊</span>
+  </div>
+
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>謝金河剖析台股劇震與AI產業鏈前景：從美國期中選舉到輝達風暴</h2>
+    <span class="score">重要度 70 · 相關度 98</span>
+    <p>財經評論人謝金河針對近期台股劇震發表解析，探討影響因素涵蓋從美國期中選舉到輝達風暴，並評估AI產業鏈未來的發展空間。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a)短期影響：在接下來1至3個月內，台股與費城半導體指數將高度震盪，AI相關概念股與半導體供應鏈首當其衝，面臨市場資金的快速調整與籌碼清洗。(b)中長期影響：半年到一年後，若AI產業實質需求與獲利無法跟上估值，供應鏈將面臨估值修正；反之則將進入更健康的應用落地分化期。(c)受影響對象：台美股市投資人、半導體與AI硬體供應鏈廠商的市場信心將轉趨保守或觀望，政策法規與選舉結果則為總體經濟增添變數。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察輝達（Nvidia）後續財報表現、美國期中選舉動向，以及台股與費城半導體指數的成交量能與支撐防線。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE81cWs5Y1J5MVZONWoyV0FQd1FyZHhDc2ozMDlRMEZXSTJFb0F6cUxaWGQ1SjFucjZKUS1aa2xCLTBjMW91bjZrUzNYd0RJS2MwWUtJbF9TRHd0TWNuZllvSjk5dmRfSEFjeXpMaFdmVkhEeGh3VWgybVBhMUxsQdIBYEFVX3lxTFBFeUZEYTJIbEtzTzBnRXMwRTBTdjVmSF9BMEQ4NDI5SmxsUzZ4ZDlwaXFmZ214VjZvNjdpLXJoZ2lQY0RlWThBRFNpWFdhTTBmRVlYTHhzcTFLVHk3UzBqMg?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>聯準會年底恐升息引發外資撤退與台股震盪，法人指出AI與半導體成長趨勢未變</h2>
+    <span class="score">重要度 67 · 相關度 95</span>
+    <p>受到聯準會可能於年底升息的傳聞影響，外資出現撤退潮，導致台股市場出現震盪。對此，法人機構表示，儘管盤勢波動，但AI及半導體產業的基本面成長趨勢並未因此反轉。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1至3個月內，外資持續調節將使台股與費城半導體指數連動的科技權值股面臨較大賣壓與波動度升高，市場資金轉趨保守。(b) 中長期影響：半年到一年後，若AI應用落地與半導體實質需求持續放量，將消化升息帶來的估值壓抑，使基本面強健的供應鏈重回上升軌道。(c) 受影響的對象或層面：台股與美股半導體投資人的市場信心將呈短期利空、長期中性偏多，外資動向與法人籌碼面將承受直接的震盪調節壓力。</p>
+    <p class="extra"><b>接下來該觀察：</b>接下來應密切觀察美國聯準會（Fed）的利率決策走向以及外資在台股的買賣超續航力。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eXp6U242cGxNVFgzbExLLVVvYVAzZG5YWGlVVllSUXUySHhxMlBQbW9Kd1BhekpZb1doTFB2MXZseXQyYnNFNG9lUkNFMS1naXpDam5kRktoQnPSAWBBVV95cUxNa2JxWFd4WmtwY2N4U3QxT2pRY0V3RmpZNW4xdTl2dHM5WldYbGtCUUxzT215WGFJWGZva0hpN3F6cFB5WjBBMEVmeXhEeHdVaHhEVzROdXl4aG12Wm5kZkk?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>美國財政部長表示將調查輝達（Nvidia）是否有不當銷售行為</h2>
+    <span class="score">重要度 67 · 相關度 95</span>
+    <p>美國財政部長公開表示，官方將對輝達（Nvidia）進行調查。此項調查的重點在於釐清輝達在產品銷售過程中，是否有任何不當的銷售情況發生。</p>
+    <p class="highlight"><b>可能造成的影響：</b>短期內（1-3個月），此調查消息可能引發費城半導體指數及輝達股價的波動，市場信心將受到短期壓抑，投資人對半導體族群的態度轉趨觀望。中長期來看（半年至一年），若調查結果顯示無重大違規，有助於釐清法律風險；反之，若爆發實質合規問題，可能促使美國政府緊縮AI晶片出口或銷售規範，衝擊全球AI供應鏈的出貨節奏與市場競爭格局。受影響的層面包含政策法規（反壟斷與合規審查）、市場信心（半導體投資情緒）及整體AI產業供應鏈，整體方向偏向中性偏空的中短期干擾。</p>
+    <p class="extra"><b>接下來該觀察：</b>美國財政部或相關監管機構後續公布的調查範圍、具體進展，以及輝達官方的回應與股價、費城半導體指數的反應。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xd2FDbnNpR05FVkpkRDQ3TjRkS2dxS21JSmk3UV8wOHVBMDBBNTduQUg2MTNibndqcTBpVWZtc0k5M2cxT3hnbW0tbGZJenkwMV9OMTNYNF91OHprRk9R?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></div>
+  </div>
+  
+  
+
+  <div class="body-label"><span>以下為今日完整分類報導，不含上方頭版精選 · 點擊標題可展開完整分析</span></div>
+
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人力資源與組織管理</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>黃仁勳辭任輝達（Nvidia）執行長，揭露創辦人治理與權限交接的危機</h3>
+          <div class="meta">The News Lens 關鍵評論網</div>
+          <p>輝達創辦人黃仁勳被迫辭任，凸顯企業必須建立權限與接班制度。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>黃仁勳辭任輝達（Nvidia）執行長，目前相關調查仍在進行中。這起事件迫使外界重新檢視創辦人突然缺席時的應對機制。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：輝達（Nvidia）股價與投資人信心在接下來1-3個月內將面臨劇烈波動，市場對於AI晶片供應鏈的穩定性產生疑慮。(b) 中長期影響：半年到一年後，科技業與各大企業將加速檢視並完善高階經理人的接班計畫、利益衝突規範與獨立處理機制。(c) 受影響的對象或層面：市場信心與投資人面臨利空衝擊；半導體供應鏈夥伴需評估高層人事變動對合作訂單的潛在影響；政策法規層面則可能促使監管機構對科技巨頭的公司治理與權限集中度提出更嚴格的要求。</p>
+          <p><b>接下來該觀察：</b>持續追蹤輝達官方對調查結果的說明以及新任領導層的接班布局與策略走向。</p>
+          <p class="sources-line">原文連結：<a href="https://www.thenewslens.com/article/271248" target="_blank" rel="noopener">The News Lens 關鍵評論網</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>台灣高鐵迎接新車並招募48名站務員，吸引高達2000份履歷投遞</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>台灣高鐵因應新車引進招募48名站務員，吸引2000人搶考。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>台灣高鐵為迎接新車上線，近期啟動站務員招募計畫，預計錄取48名新進人員。此項招募活動引發熱烈迴響，總計湧入高達2000份履歷爭相搶考。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在接下來1-3個月內，台灣高鐵將進行高強度的篩選與面試作業，並展開新進人員的基礎教育訓練；同時，未錄取的求職者將回流至一般服務業與零售市場，尋找替代職缺。(b) 中長期影響：隨著新車陸續到位與新血加入，半年到一年後高鐵的前線服務人力調配將更加充裕，有助於維持甚至提升尖峰時段的旅客服務品質與營運效率。(c) 受影響的對象或層面：在勞動市場層面上，顯示求職者對大型交通服務業的穩定性偏好（利多）；對高鐵公司而言，充沛的人才庫有助於優化人力資源配置與提升新車上線的服務妥善率（利多）。</p>
+          <p><b>接下來該觀察：</b>觀察未來高鐵新進站務員的報到率、離職率，以及後續是否有針對其他營運職缺的擴大招募計畫。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2JkRXdacVNZTUVRenVNSHB5MnZ3RmdRN29RUnUxV3VjZTJuZ0ZNeXozLXI3TjlERUdoXzlhbmU1dkdYN3ItVWpSekJLVWFtRDE2VGFhYjd4S2lZSjJYWEpqS0RXUE9ZcnlqYV9uaUxQc0x6bDJVSzR0Q1BkX2IwTTNB?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>高雄岡山國小校長遭勞工局認定職場霸凌並被教育局解職，引發家長與教師抗議並質疑政治干預</h3>
+          <div class="meta">自由時報即時新聞</div>
+          <p>高雄岡山國小校長因職場霸凌成立遭解職，引發家長與教師反彈抗議。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>高雄市岡山國小校長游柏芬遭到校內老師申訴職場霸凌，經高雄市勞工局調查認定成立。教育局隨後將該校長火速解職，此舉引發部分家長和教職員不滿並計畫發起抗議，質疑過程涉及政治干預。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，岡山國小內部行政運作與師生情緒將受衝擊，家長與教師的抗議行動可能擴大，迫使高雄市教育局必須正面回應外界對政治干預與處分程序的質疑。(b) 中長期影響：半年到一年後，此案可能成為各級學校處理職場霸凌與人事解職的重要判例，並影響教育主管機關未來在處理類似勞資爭議時的拿捏標準與行政效率。(c) 受影響的對象或層面：政策法規與地方政府教育行政面受到直接影響，方向偏向中性至利空，主要衝擊公部門人事管理的公信力，以及學校基層組織的穩定度與信任感。</p>
+          <p><b>接下來該觀察：</b>觀察高雄市教育局後續針對抗議行動的官方回應，以及校長解職案是否會引發進一步的法律訴訟或行政救濟。</p>
+          <p class="sources-line">原文連結：<a href="https://news.ltn.com.tw/news/life/breakingnews/5649161" target="_blank" rel="noopener">自由時報即時新聞</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>衛福部推動檢驗數據跨院互通，以減少民眾重複檢查</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>衛福部推動檢驗數據身分證跨院互通，旨在減少民眾重複檢查。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>衛福部推出檢驗數據身分證跨院互通機制。此舉的主要目的是為了減少醫療院所之間的重複檢查。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，配合政策的醫療院所與資訊系統商將率先調整介面與流程，民眾就醫時可感受到跨院調閱檢驗報告的便利性。(b) 中長期影響：半年到一年後若全面普及，將顯著降低健保醫療資源的浪費，並加速醫療大數據的累積與應用。(c) 受影響的對象或層面：消費者（病人）享有就醫便利與減輕經濟負擔為利多；醫療院所與資訊系統商面臨系統整合與流程調整；政策法規面則推動醫療資料共享規範的落實。</p>
+          <p><b>接下來該觀察：</b>觀察未來跨院互通機制的實際涵蓋醫療院所數量與系統穩定度。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pOHlDaFc0UlhUTHU1VlZGTkhIM3lubEJTNnpFWnNOY3M4UDF5OEJ2aVJibkgtSjZMdWtFMkVkcXp2dmN3NEdHdEZvOVN2SW1UenBORG9UOUtaSUxvaHdz?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>餐飲與零售</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>香港餐飲業寒冬：兩家知名食肆接連停業，米其林二星名廚茶室也宣告撐不住</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>香港餐飲市場持續低迷，兩家食肆接連停業，連米其林二星名廚開設的茶室也宣告不敵營運壓力。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>香港餐飲市場近期傳出營運危機，兩家食肆接連宣佈停業，其中包含由米其林二星名廚主理的茶室。相關餐飲品牌因不堪負荷營運成本與市場環境而被迫結束營業。</p>
+          <p><b>可能造成的影響：</b>短期內（1-3個月），香港餐飲業的倒閉潮恐加速蔓延，從業者與房東將面臨更大的租金談判與裁員壓力，市場悲觀情緒升溫。中長期來看（半年到一年），若高通膨與消費疲軟持續，將促使餐飲業加速洗牌，高端與中小型餐飲皆需轉型為輕量化或自動化營運以降低成本。受影響對象包含餐飲從業人員（面臨失業或薪資縮減風險，屬利空）、餐飲品牌供應鏈（拉款與訂單減少，屬利空）、以及整體餐飲市場信心（消費與投資轉趨保守，屬利空）。</p>
+          <p><b>接下來該觀察：</b>觀察後續香港餐飲業的整體倒閉數據、商場店面空置率變化，以及大型餐飲集團的財報與應對策略。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JZ0tIbUVVSFZTa28weEU3bmlRbHN5bUhNSHhUUDlzMTAtUjJlQ2liMHA2UF9WWUFUYVdoMllnU0JIbmw0VTJ4OThwY2UwX0VH?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人工智慧與科技</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>TechCrunch盤點多款可直接內建於文字訊息中的頂尖AI agents</h3>
+          <div class="meta">TechCrunch(美國科技媒體)</div>
+          <p>TechCrunch整理了一系列可直接整合進文字訊息中的各類頂尖AI agents清單。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>TechCrunch發布了一份報導，整理並列出了目前市場上最值得關注的AI agents清單。這些AI agents具備不同的應用定位，涵蓋通用助理、家庭管理、旅遊規劃以及工作協作等領域，且能夠直接在文字訊息（text messages）中使用。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，一般消費者與科技嘗鮮者將更容易在日常通訊軟體中接觸並試用各類AI agents，推升對話式AI的日常滲透率。(b) 中長期影響：半年到一年後，通訊軟體可能演變為超級應用程式（Super App）或AI agents的聚合平台，改變軟體服務的分發渠道與商業模式。(c) 受影響的對象或層面：消費者將享有更便利的即時助理服務（利多）；軟體開發商與通訊平台業者面臨介面與流量入口的重組，需加速布局整合或防禦策略（中性偏競爭）。</p>
+          <p><b>接下來該觀察：</b>觀察各大主流通訊軟體是否會推出自家的AI agents生態系或開放第三方API整合。</p>
+          <p class="sources-line">原文連結：<a href="https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>華為高管余承東發言稱開車可睡覺引發爭議，隨後改口呼籲駕駛應專心開車</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>華為常務董事余承東因公開宣稱使用自動駕駛時可睡覺而惹議，隨後緊急改口。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>華為高層余承東公開發表「開車可以睡覺」的言論，引發外界對自動駕駛安全性的高度爭議。隨後，余承東隨即改口，呼籲駕駛人仍應專心開車。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：監管機關與交通主管部門可能加強對車廠自動駕駛廣告與功能說明的審查，相關車廠將被迫調整行銷口徑。(b) 中長期影響：大眾對智慧駕駛技術的信任度可能受到波動，促使產業更嚴格定義輔助駕駛與全自動駕駛的界線，並加速推動相關法律規範。(c) 受影響的對象或層面：消費者面臨安全認知教育的調整；車廠與供應鏈需承擔更嚴格的合規與公關壓力；市場對自動駕駛技術的商業化進程保持審慎中性態度。</p>
+          <p><b>接下來該觀察：</b>後續相關監管機構是否針對自動駕駛宣傳發布更嚴格的限制規範。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CdC1qdWZXcUZ4UVFoWDExVnNWenZkdnVKN1U5WHhtNkZHR3dQc0RCVnNRTGFraDJEV2hUb045c1Z1TmIyTTNFd1JYSmxwLWo1TVhITG5iMkFPMWduYmc?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>加密通訊軟體Signal為應對AI監控威脅，限制手機截圖功能</h3>
+          <div class="meta">TechCrunch(美國科技媒體)</div>
+          <p>通訊軟體Signal在Android與iOS版本中限制使用者截圖，以應對AI監控威脅。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>加密通訊軟體Signal正在限制Android和iOS應用程式使用者的截圖功能。此舉是為了應對AI監控所帶來的生存威脅而採取的防護措施。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，Signal的活躍用戶與高度注重隱私的族群將直接面臨截圖限制帶來的操作不便，隱私通訊社群將出現反彈或討論潮。(b) 中長期影響：半年到一年後，若AI監控威脅加劇，其他通訊與協作軟體可能跟進實施更嚴格的防截圖或防複製機制，改變數位內容與對話的流通方式。(c) 受影響的對象或層面：消費者與隱私保護組織受到的影響為直接利多（隱私防護提升），但對需要留存對話紀錄的一般使用者則為操作利空；同時這也對資安軟體與AI監控技術的發展方向產生政策與市場信心的中長線影響。</p>
+          <p><b>接下來該觀察：</b>觀察Signal後續是否會針對限制截圖功能推出替代的資料匯出方案，以及其他通訊軟體是否跟進類似的AI防禦政策。</p>
+          <p class="sources-line">原文連結：<a href="https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>AI新創獨角獸Anthropic是否有能力將安全擺在獲利之前？</h3>
+          <div class="meta">The Verge(美國科技媒體)</div>
+          <p>Anthropic成功在那斯達克上市，但其龐大的算力成本與安全承諾正考驗著公開市場的現實壓力。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>AI實驗室Anthropic上週四正式在那斯達克上市，成為首家上市的純AI實驗室，其發行價為83美元並一度飆升至111美元。然而，該公司面臨高達數千億美元的未來算力帳單，且其複雜的創辦人控制與長期利益信託結構使其在維持AI安全與追逐商業利潤之間陷入拉鋸。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，華爾街與投資人將密切檢視Anthropic財報中的算力支出與營收成長率，中小企業與開發者則會持續透過內部基準測試，精算高價的Anthropic模型與平價開源模型的使用比例。 (b) 中長期影響：半年到一年後，若算力成本無法透過營收打平，Anthropic恐面臨被迫削減高成本的安全研究或調漲企業與消費者價格的壓力，其獨特的創辦人控制結構也可能在資本壓力下遭到質疑或侵蝕。 (c) 受影響的對象或層面：影響層面涵蓋企業供應鏈（如輝達的晶片供給與算力定價）、市場信心（AI泡棉與估值是否能維持），以及企業客戶（面臨模型成本管控與資料主權的權衡，總體呈現利空與利害並存的中性偏謹慎格局）。</p>
+          <p><b>接下來該觀察：</b>觀察Anthropic未來幾季的財報表現、算力支出增幅，以及其是否會在財務壓力下逐漸放棄或縮減原有的安全倡議。</p>
+          <p class="sources-line">原文連結：<a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure" target="_blank" rel="noopener">The Verge(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>市場與總體經濟</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>台股回歸基本面：AI產業鏈龍頭財報總體檢與行情展望</h3>
+          <div class="meta">Google News - 台股(限定媒體)</div>
+          <p>台股聚焦基本面，透過AI供應鏈龍頭企業的財報表現來檢視下一波行情的支撐力道。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>經濟日報報導指出台股正回歸基本面，並對AI鏈龍頭企業的財報進行總體檢，探討誰能撐起下一波台股行情。文章主要關注點在於以AI供應鏈為主體的企業財務數據表現與後續市場走勢。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，AI供應鏈相關的台股權值股與半導體族群，將直接受到財報優劣的檢驗，市場資金將迅速流向具備實質獲利支撐的龍頭企業。(b) 中長期影響：半年到一年後，若AI鏈龍頭財報持續驗證終端需求強勁，將推動台股行情從本夢比走向本業獲利驅動的健康多頭格局；反之若不如預期則可能面臨估值修正。(c) 受影響的對象或層面：主要影響台股市場信心與電子權值股的股價走勢，屬於對台股投資人及半導體供應鏈有利多或利空導向的關鍵訊號。</p>
+          <p><b>接下來該觀察：</b>接下來應密切觀察AI供應鏈龍頭企業的實際財報數據、毛利率變化以及法說會對未來季度的展望說法。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTWGN2OVRITGhHRDJpTWU4c0JyQkZJdWpVeW41OHJZbmFGR1dSZ2UzS253RHcyTDY5TlVQemg4a2h1dkdreTh3VEVWOEJQblNkMGxlYlRNRVVHZ9IBX0FVX3lxTE4tWkpFa1R1WVBzR281TWpFRWpaMlRUMlhIZ3dBbmNINUxGMGd5S3NlYjZ6NXltYVFZUEJldEJaRmo1RVlMVG9FXzhJU1VGeFVWY1dSREFib1JjdUdfQlFJ?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  
+
+  <div class="colophon">
+    <span>每日情報 · 私人情報摘要，不對外公開發布</span>
+    <span>由 Gemini 分析生成 · 內容僅供參考</span>
+  </div>
+
+</div>
+</body>
+</html>
