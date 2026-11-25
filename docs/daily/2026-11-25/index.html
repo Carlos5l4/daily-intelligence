@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日情報 — 2026-11-25</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F3EEE1; --paper-dark: #EAE3D0; --ink: #201D18; --ink-soft: #4A453C;
+    --rule: #C9BFA5; --accent: #7A2A28; --accent-soft: #9C6B4E;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background: var(--paper-dark); color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif; -webkit-font-smoothing:antialiased; }
+  .sheet{ max-width: 900px; margin: 0 auto; background: var(--paper);
+    padding: 40px 48px 60px; box-shadow: 0 0 40px rgba(0,0,0,0.08); }
+
+  .masthead{ text-align:center; padding-bottom: 18px; }
+  .masthead .eyebrow-line{ display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; letter-spacing:0.08em; color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 14px; }
+  .masthead h1{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 54px;
+    letter-spacing: 0.02em; margin: 4px 0 6px; line-height:1; }
+  .masthead .subtitle{ font-style: italic; color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  .masthead .rules{ border: none; border-top: 3px solid var(--ink); margin: 0 0 3px; }
+  .masthead .rules.thin{ border-top: 1px solid var(--ink); margin-bottom: 0; }
+
+  .brief-box{ margin: 26px 0 34px; padding: 20px 24px;
+    border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--paper-dark); }
+  .brief-box .label{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 13px;
+    letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+  .brief-box p{ font-size: 17px; line-height:1.75; margin:0; }
+  .brief-box p::first-letter{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 46px;
+    float:left; line-height:0.8; padding-right:8px; padding-top:4px; color: var(--accent); }
+
+  .frontpage-label{ display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .frontpage-label h2{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 16px;
+    letter-spacing:0.1em; margin:0; color: var(--ink); }
+  .frontpage-label .line{ flex:1; border-top: 2px solid var(--ink); }
+  .frontpage-label .sub{ font-size:11.5px; color:var(--ink-soft); font-style:italic; white-space:nowrap; }
+
+  .top3-block{ padding-bottom: 24px; margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+  .top3-block:last-of-type{ border-bottom: 3px double var(--ink); margin-bottom: 36px; }
+  .pill-tag{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.02em;
+    color:#fff; background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 8px; }
+  .top3-block h2{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 24px; line-height:1.4; letter-spacing:0.01em; margin: 0 0 10px; }
+  .top3-block .score{ display:inline-block; font-size:12px; color:var(--ink-soft);
+    border:1px solid var(--rule); padding:2px 8px; margin-bottom: 12px; }
+  .top3-block p{ font-size:15px; line-height:1.75; margin: 0 0 10px; }
+  .top3-block .highlight{ font-size:15px; line-height:1.7; padding-left:14px;
+    border-left: 3px solid var(--accent-soft); color: var(--ink); margin-bottom:12px; }
+  .top3-block .highlight b{ color:var(--accent); font-style:normal; }
+  .top3-block .extra b{ font-weight:600; color: var(--accent); }
+  .top3-block .sources-line{ font-size:12px; color:var(--ink-soft); margin-top:6px; }
+  .sources-line a, .article .meta a{
+    color: var(--accent-soft); text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
+  }
+  .sources-line a:hover, .article .meta a:hover{ color: var(--accent); border-bottom-style: solid; }
+
+  .body-label{ text-align:center; margin: 6px 0 30px; }
+  .body-label span{ font-size:11px; letter-spacing:0.2em; color:var(--ink-soft);
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding: 4px 0; display:block; }
+
+  .category-block{ margin-bottom: 46px; }
+  .section-head{ background: var(--ink); color: var(--paper); padding: 11px 18px; margin-bottom: 20px; }
+  .section-head h2{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 20px;
+    letter-spacing: 0.1em; margin:0; }
+
+  .article-columns{ column-count: 2; column-gap: 34px; column-rule: 1px solid var(--rule); }
+  .article{ break-inside: avoid; margin-bottom: 20px; }
+  .article summary{ list-style:none; cursor:pointer; position:relative; padding-right:22px; }
+  .article summary::-webkit-details-marker{ display:none; }
+  .article summary::after{ content:"展開 ＋"; position:absolute; right:0; top:2px;
+    font-size:11px; color:var(--accent); white-space:nowrap; }
+  .article[open] summary::after{ content:"收合 －"; }
+  .article h3{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 16px; line-height:1.5; letter-spacing:0.01em; margin: 0 22px 5px 0; }
+  .article .meta{ font-size: 11px; color: var(--ink-soft); margin-bottom: 7px; }
+  .article summary p{ font-size: 13.5px; line-height:1.6; margin: 0 0 10px; color: var(--ink-soft); }
+  .article .expand-body{ margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+  .article .expand-body p{ font-size: 13.5px; line-height:1.65; margin: 0 0 8px; }
+  .article .expand-body b{ color: var(--accent); font-weight:600; }
+  .article .keywords{ font-size:11.5px; color:var(--ink-soft); margin-top:6px; }
+
+  .colophon{ margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--ink);
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--ink-soft); }
+
+  @media (max-width: 720px){
+    .sheet{ padding: 26px 20px 40px; } .masthead h1{ font-size: 38px; }
+    .article-columns{ column-count:1; } .colophon{ flex-direction:column; gap:4px; }
+    .frontpage-label .sub{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="eyebrow-line">
+      <span>第 001 期</span>
+      <span>PERSONAL DAILY INTELLIGENCE(每日情報)</span>
+      <span>2026年11月25日 星期三</span>
+    </div>
+    <h1>每日情報</h1>
+    <div class="subtitle">今天分析 295 則資訊，篩出 13 則值得你注意 · 預估閱讀時間 6 分鐘</div>
+    <hr class="rules"><hr class="rules thin">
+  </div>
+
+  <div class="brief-box">
+    <div class="label">今日三十秒</div>
+    <p>輝達執行長黃仁勳在美國總統川普介入下重掌兵符，激勵台股今日強勢大漲，但此事件也引發市場對半導體產業潛在「黑天鵝」風險的擔憂。對此，財訊傳媒董事長謝金河分析，台灣雖面臨地緣政治與政策變數，長期而言仍具備產業優勢，穩居全球贏家地位。而在全球布局方面，半導體龍頭台積電已正式送件，申請於美國德州建立新廠，持續推進海外產能擴張。</p>
+  </div>
+
+  
+  <div class="frontpage-label">
+    <h2>頭版精選</h2>
+    <div class="line"></div>
+    <span class="sub">跨類別綜合評選，不重複出現於下方分類區塊</span>
+  </div>
+
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>黃仁勳回歸輝達掌權，引發台股狂歡與半導體潛在黑天鵝風險</h2>
+    <span class="score">重要度 80 · 相關度 90</span>
+    <p>在美國總統川普的介入下，黃仁勳重新掌管輝達。此一變動引發台灣股市的熱烈反應，股民情緒亢奮。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台股與費城半導體指數將高度反應此人事變動帶來的市場信心，供應鏈相關概念股短線波動劇烈。(b) 中長期影響：半年到一年後，若政治力介入科技企業營運的模式成為常態，可能打亂半導體全球分工與輝達的長期策略布局。(c) 受影響對象與層面：市場信心與產業供應鏈將面臨直接衝擊，在政治力干預下，半導體類股的投資風險與不確定性顯著增加，整體偏向中性偏空的中長期隱憂。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察川普政府後續對科技巨頭的干預程度以及費城半導體指數與台股供應鏈的實際表現。</p>
+    <div class="sources-line">來源：<a href="https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a>、<a href="https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology" target="_blank" rel="noopener">The Verge(美國科技媒體)</a>、<a href="https://ec.ltn.com.tw/article/breakingnews/5652315" target="_blank" rel="noopener">自由時報即時新聞</a>、<a href="https://www.bbc.com/zhongwen/articles/crp3eqg9l8eeo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC 中文網</a>、<a href="https://www.thenewslens.com/article/271315" target="_blank" rel="noopener">The News Lens 關鍵評論網</a>、<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2dnp2MTZPMS1GdVJTMk8xbnJUUk1rTFRPYllJZHZweW5YQVhNZ3QxbFZ3VHRKQTFFRzhWNTA3eVh0b19fTFhqYXh6UVhhT2VC0gFWQVVfeXFMTmtRek1yaDFWQmpUelJBNG0tQmxGNEVsWENneDgtVW9qLVpxUDhGUmFBeWE0OG1XX1NPOEpwY1oycWhiWnE1cm9ObjhFUVdQUnk5VkU4Z2c?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a>、<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1JdUVfbTdwYW1laEZueXpFNHVjWGhQa050UXhKeFVSZzBpZVM2SDdVLWt6aV9yczEzRTlyVF8tWmJ2T1Jfa0laNk1UdmRTSktKQjhYSkJFOWFsRllwVkg0MS1oaVNzb1ZqQUNtRXBwdU81TnBEYnNpd184c3I?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a>、<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IQnF5SkhZbTBqN181elZPTDlMWVZBN2FhcUpZMFI3d3c3U0U3N05EX2lTNnUweFBXZkZwV1lJNERYSzE3X1FNc0F1cW9tTmk3S1dpczlVdWNsTTNuWnc?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a>、<a href="https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC World News(BBC國際新聞)</a>、<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4a0tSZnFZQ2xndkVoWmQ1TGxpZW5kbm9nYlRaSjFicGhOYVlISnoteWVOUFNwTVRQb0o3NWE1ekFtb3N2MmQ3Mmh3SnhnQlBsaVpiZlVmTC1YSWxHYVE?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>黃仁勳回歸帶動台股飆漲，謝金河分析點出兩大變數但看好台灣長期優勢</h2>
+    <span class="score">重要度 66 · 相關度 90</span>
+    <p>輝達執行長黃仁勳回歸帶動台股飆漲。財經專家謝金河對此發表看法，揭示了局勢中的兩大變數，同時強調台灣在整體情勢中長期而言仍然是贏家。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台股與費城半導體指數的投資人信心將獲得提振，相關AI供應鏈個股波動加劇。(b) 中長期影響：半年到一年後，市場將持續檢視謝金河所提及的兩大變數是否發酵，進一步決定外資對台股的資金配置與半導體長線走勢。(c) 受影響的對象或層面：市場信心與台股/美股半導體投資人偏向利多，科技產業供應鏈則需密切關注變數帶動的實質訂單變化。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察謝金河所指出的兩大變數後續發展，以及台股與費城半導體指數的實際走勢表現。</p>
+    <div class="sources-line">來源：<a href="https://ec.ltn.com.tw/article/breakingnews/5652312" target="_blank" rel="noopener">自由時報即時新聞</a>、<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NaWp6cTcyRXU5Ujlvb3FXT0M3UHNwbm9pMVhKdW4yZ3BocU10eTBDX0VueFFRdk03YmdXR2lGcmdhOGhMTko0LW41czRVcjFWX1JkNzRpalo?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>台積電正式遞交德州新廠設立申請</h2>
+    <span class="score">重要度 62 · 相關度 90</span>
+    <p>台積電已針對德州新廠計畫完成相關申請送件程序。此消息由經濟日報報導披露。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，美國聯邦與地方政府將進行審查程序，相關半導體設備供應鏈與在地工程服務商將開始評估合作機會，市場信心獲得支撐。(b) 中長期影響：半年到一年後若審查順利推進，將實質擴大美國本土高階半導體產能，深化台積電在北美市場的在地化製造優勢，並帶動周邊半導體生態系成形。(c) 受影響的對象或層面：產業供應鏈與市場信心面臨利多影響，美國半導體政策法規的執行細節也將是關注重點。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察德州新廠申請案的審查進度以及後續的建廠時程規劃。</p>
+    <div class="sources-line">來源：<a href="https://ec.ltn.com.tw/article/breakingnews/5652218" target="_blank" rel="noopener">自由時報即時新聞</a>、<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubDhlbTZHQTlXUm1faHVmZFBQU21HMEpvVXpvQm5PVWVFRU9zSmJweEJ6d1BfeGNZaDZLNW8tQ2szaWIwR3VjS2lSVUxWeFFTRGp6Tk5NaVNkUdIBX0FVX3lxTE9xRDg2S3NGNGRCVWZrX1RhM0RLejhlblAwUnJXOUh3UjNSRlpHVFMtNVhnT3l2VFJIMFM2bkpUNkNRWHVTbHEtckNYZG1QTENVZGxvNGgwM1NpRUYxLVdV?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></div>
+  </div>
+  
+  
+
+  <div class="body-label"><span>以下為今日完整分類報導，不含上方頭版精選 · 點擊標題可展開完整分析</span></div>
+
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人力資源與組織管理</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>台灣製造業就業人數連續六年出現萎縮現象</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>台灣製造業就業人數持續衰退，已連續六年呈現萎縮走勢。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>根據報導指出，台灣製造業的就業人數已經連續六年出現萎縮。除此之外，未提及其他更進一步的具體細節與數據。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：勞動主管機關與相關產業公會將直接感受到人力短缺與轉型壓力，企業加速評估自動化工具以彌補人力缺口。(b) 中長期影響：若趨勢延續，半年到一年後將迫使更多傳統製造業面臨轉型或外移壓力，並推動人力資源與教育訓練體系必須針對新技能進行大幅度調整。(c) 受影響對象與層面：產業供應鏈與勞動市場將直接受到結構性利空衝擊，迫使企業端重新審視人力資源配置與AI自動化應用比例。</p>
+          <p><b>接下來該觀察：</b>後續應觀察官方公布的製造業就業數據變化，以及企業導入自動化與AI工具的實際替代速度。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE40TkZpbjdsbnNxbEtMUDVCMURhMjFZcXBmX0hiYkZjUS1JYUxkS2F2bWVUVzJuR09sTEtTNko3clNudUNPY25vNGRDaTZBY0pL0gFWQVVfeXFMTk1YakhGTGZHbDMzMGFiU1UxZ1AwWGhIM2t0WWZvR3pOVnVHYnR1dmlPclJzeDU4cmpKRzJqRGt5R3ZSRTMwc1c4MG44RUVuaVZham84N1E?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>科技業新建廠房職災頻傳，勞動部勞動檢查開罰近新台幣800萬元</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>科技業新建廠房職災頻傳，勞動部實施勞檢並開罰近800萬元。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>勞動部針對科技業新建廠房職災頻傳的問題進行專案勞動檢查。檢查結果發現多項違規並依法開罰，總罰鍰金額接近800萬元。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：相關科技大廠與承包營造商在1至3個月內將全面檢視工地安全，並面臨停工改善或增加工安成本的壓力。(b) 中長期影響：半年至一年後，企業將被迫拉高工安與教育訓練預算，進而影響建廠進度與資本支出成本。(c) 受影響對象：產業供應鏈之營造與科技廠房承攬商面臨利空，勞動法規執行將更趨嚴格，企業合規成本上升。</p>
+          <p><b>接下來該觀察：</b>後續勞動部的勞檢裁罰擴大情形，以及科技大廠在建廠工程上的工安改善成效。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBETy14NFo0Wi1va0lxQVBFN2ZPY2tmOEJYMDYzNHc1UXRJZk83b0piNlFDUDVXb0l6UV9DcUN6bUhlUVFUelNIdDFSS25pQXFUVEZmRzZhWlcyZ9IBX0FVX3lxTE91dVFObHplVWNNYnB0T1ltX3dRdjRwVmM3WHJsWDRpNkotRFR3S0hzUjgxTHZWU3dQN3FnVlR2TEVtMktGaTlrMms0ck85VGRnQldJRThWb1haZ0RTeHJ3?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>最低工資明年調漲引發勞退級距連動，預計135萬名勞工退休金將增加</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>因應明年最低工資調漲，勞退提繳級距隨之調整，使135萬名勞工的退休金變多。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>隨著最低工資預計在明年調漲，連帶使勞工退休金提繳級距必須進行調整。此項變動將直接影響並增加135萬名勞工的退休金金額。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，企業人資與薪酬部門必須全面檢視並調整員工的勞退提繳級距，以符合法規要求；對於依賴基層勞工較多的連鎖餐飲與零售產業而言，人事成本將面臨立竿見影的上升壓力。(b) 中長期影響：隨著最低工資與退休金基數的墊高，企業在人力配置上將更傾向導入自動化工具或AI Agent來替代部分人力，以長期稀釋不斷攀升的法定勞動成本。(c) 受影響的對象或層面：政策法規面直接調升了提繳標準；產業/供應鏈層面（特別是連鎖餐飲與零售業）面臨人力成本增加的利空；勞工群體則獲得實質退休金提存增加的利多。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察勞動部關於最低工資調整與勞退級距修正的正式公告及實際執行細節。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNZERxQWRmQjFzd1djVVpmOFJLNWVLZHk1clpCeXZZRXgyNGxlV0tfSEgzZW9GQVJZVUxOalh2aE1RX2xENThfeFlxaHl0VGJuTWEzUmJKNWVlOEJVb0l1NXAtNml3VnY0TTBSTmdidTAycWJ6c3VScFlUVFc3b0ZOS3hKTWbSAV9BVV95cUxOdVRBd1VqbWZWVXJGQUZqRnBXWmNCamJEV1RkNlB5MTV0TE4wVnNFMWtRcmZlaDZkU002cC1SamFoTXZNMW1hdllSUG9ZeXBrQXdTTG5HUmZ3MUw3aVFuSQ?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>金管會放寬保險業聘用跨域人才範圍，新增醫療與不動產等5大領域</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>金管會放寬保險業聘雇跨領域專業人才範圍，新增醫療與不動產等5個領域。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>金融監督管理委員會宣布放寬保險業聘用跨領域專業人才的適用範圍。此次政策調整具體新增了醫療及不動產等共5個領域。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，大型保險公司將率先檢視內部人力結構，並針對醫療、不動產等5大領域展開跨域人才的招募與布局，提升相關專業部門的編制。 (b) 中長期影響：半年到一年後，保險業將能更深入投資與經營醫療及不動產相關業務，帶動資產配置與商業模式的轉型，同時也促使金融與其他產業的專業人才流動更加頻繁。 (c) 受影響的對象或層面：保險業內部的HRBP與人力資源制度將面臨薪酬與績效考核機制的調整（政策利多）；醫療與不動產領域的專業人才將迎來更多元的職涯發展機會（利多）。</p>
+          <p><b>接下來該觀察：</b>觀察各家保險公司後續實際發布的跨域人才招募職缺數量，以及金管會是否進一步頒布相關的配套細則。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE11Y1NWR3NsWGVRVE83YjlUd0E2a3hfWFVnZktiaDhFRm5DUWMzYWJlQ3FQbHJ2anZJcmZyYkh5bWc4N2hwVnE3QW5xWHQ0RmtteHNXQzg0cnc0UlZNLXc?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>餐飲與零售</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>餐廳營運情報平台 Oscar AI 推出行動應用程式與 AI 對話功能</h3>
+          <div class="meta">QSR Magazine(美國連鎖餐飲產業雜誌)</div>
+          <p>Oscar AI 發布手機 App 與 AI 聊天功能，協助連鎖餐飲經營者即時監控業績與排班。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>Oscar AI 推出專為多門市餐飲業者設計的行動應用程式，並整合 AI 對話功能。用戶現在可透過自然語言查詢銷售趨勢、勞動力配置、作業效率及顧客反饋等營運數據。</p>
+          <p><b>可能造成的影響：</b>短期內，餐飲督導與門市經理能顯著縮短排班調整與處理客訴的時間，營運效率直接優化；中長期來看，AI 驅動的決策模型將成為連鎖業者的標準配置，數據分析能力將取代傳統經驗傳承，成為市場競爭的決勝點。對連鎖餐飲產業而言，這屬於營運利多，有助於降低人力管理與庫存浪費成本。對市場信心層面，此類能將數據變現（降本增效）的 SaaS 解決方案，將持續獲得連鎖零售業的投資偏好，進一步推動餐飲數位化轉型概念股的成長動能。</p>
+          <p><b>接下來該觀察：</b>觀察此類 AI 營運工具在跨國連鎖體系中，針對勞動力與銷售數據預測的準確度及實際節約成本的量化數據。</p>
+          <p class="sources-line">原文連結：<a href="https://www.qsrmagazine.com/news/oscar-ai-launches-mobile-app-and-ai-powered-chat-feature/" target="_blank" rel="noopener">QSR Magazine(美國連鎖餐飲產業雜誌)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>夏威夷生魚飯品牌Koibito Poké選定Square作為技術合作夥伴以支援全國擴張</h3>
+          <div class="meta">QSR Magazine(美國連鎖餐飲產業雜誌)</div>
+          <p>美國夏威夷生魚飯連鎖品牌Koibito Poké導入Square統一商務平台，作為全國快速擴張的技術基石。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>擁有10家分店的美國夏威夷生魚飯連鎖品牌Koibito Poké宣布，選擇Square作為其統一的商務平台。該品牌透過Square的硬體、API與生態系（包含Square Kiosk、Square Shifts及Thanx整合的會員與App系統），支援其從10家分店擴展至數百家分店的加盟擴張計畫。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，Koibito Poké的10家現有門市與加盟商將全面使用Square系統與自動化行銷工具，透過追蹤顧客造訪頻次（特別是關鍵的第三次造訪），精準執行自動化行銷與回流客召回。(b) 中長期影響：若系統整合順利，半年到一年後該品牌將能更有效率地支援其區域開發商（Regional Developer）模式，加速從10家店跨入全國數百家分店的擴張步伐。(c) 受影響的對象或層面：對連鎖餐飲同業與POS科技供應商而言（產業層面），這項合作屬於利多，證明瞭整合型數位工具能有效降低連鎖加盟的營運摩擦力並提升顧客留存率；對消費者而言，則能享有更流暢的點餐體驗與更精準的會員回饋。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察Koibito Poké在導入Square後，其加盟店的擴張速度以及顧客回流率（特別是達到第三次造訪的比例）是否有顯著提升。</p>
+          <p class="sources-line">原文連結：<a href="https://www.qsrmagazine.com/news/koibito-poke-selects-square-as-technology-partner-to-support-national-expansion/" target="_blank" rel="noopener">QSR Magazine(美國連鎖餐飲產業雜誌)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人工智慧與科技</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>新竹市政府推出「AI審約神器」，協助民眾與業者審查預售屋定型化契約</h3>
+          <div class="meta">自由時報即時新聞</div>
+          <p>新竹市府推出預售屋契約AI審核系統，協助民眾、業者與公務端進行契約審查與判讀。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>新竹市政府運用AI技術推出兩套系統，分別是在民眾與業者端推出的「預售屋定型化契約AI審核系統」以協助契約檢視，以及在公務端導入的「預售屋契約法律AI判讀輔助資訊系統」，輔助地政同仁進行條文比對與疑義判讀。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，新竹地區準備買賣預售屋的民眾與建商將率先試用此系統，購屋族能更快速揪出違規條款，地政局承辦人員的合約審查負擔也將獲得緩解。(b) 中長期影響：半年到一年後若成效顯著，此類AI審約工具極可能被其他縣市政府仿效推廣，帶動全台不動產交易行政流程的自動化升級。(c) 受影響的對象或層面：消費者獲得更透明的保障（利多），建商需更嚴格遵守定型化契約規範（中性偏利空違規者），政策法規與地方政府行政效能則朝向智慧化發展（利多）。</p>
+          <p><b>接下來該觀察：</b>觀察此系統實際上線後的審查準確率、民眾與建商的實際使用回饋，以及是否擴大至其他縣市或中央部會跟進採用。</p>
+          <p class="sources-line">原文連結：<a href="https://estate.ltn.com.tw/article/29447" target="_blank" rel="noopener">自由時報即時新聞</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>亞馬遜（Amazon）斥資75億美元併購Decart，押注軟體技術以縮小與輝達（Nvidia）的晶片差距</h3>
+          <div class="meta">TechCrunch(美國科技媒體)</div>
+          <p>亞馬遜斥資75億美元併購Decart，旨在透過軟體提升自家Trainium晶片的運算效率。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>亞馬遜決定以傳聞中的75億美元收購新創公司Decart。這項併購行動是亞馬遜提升其Trainium系列晶片效率的整體努力之一。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，市場與半導體供應鏈將密切關注亞馬遜如何整合Decart的軟體技術，這將直接影響外界對其Trainium晶片競爭力的評價與採購意願。(b) 中長期影響：如果軟體優化策略奏效，半年到一年後，大型雲端服務商將更有能力降低對輝達高價硬體的重度依賴，進一步壓抑部分高階晶片的溢價空間。(c) 受影響的對象或層面：此趨勢對產業供應鏈（如AI晶片製造商與雲端服務商）屬於結構性利多與競爭格局的重塑，同時也將直接牽動半導體市場信心與相關科技股的估值走向。</p>
+          <p><b>接下來該觀察：</b>觀察亞馬遜 Trainium 晶片在導入 Decart 技術後的實際運算效能表現與客戶採用率。</p>
+          <p class="sources-line">原文連結：<a href="https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>市場與總體經濟</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>台指期跌破3萬9千點！費半暴跌9%、輝達挫8%、台積電ADR跌5%原因揭曉</h3>
+          <div class="meta">Google News - 台股(限定媒體)</div>
+          <p>台指期失守3萬9千點，費半瀉9%、輝達挫8%、台積ADR跌5%。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>台指期失守3萬9千點關卡。同時，費城半導體指數大瀉9%，輝達股價挫跌8%，台積電ADR也下跌5%。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台美股市投資人與機構法人將面臨高度波動與持股信心潰散的壓力，科技股與半導體供應鏈股價恐持續面臨修正。 (b) 中長期影響：若半導體與AI晶片龍頭的跌勢延續，半年到一年後可能引發資金從高估值的科技成長股撤離，並對整體資本市場的估值邏輯與企業融資環境造成保守化的轉變。 (c) 受影響的對象或層面：市場信心與台美半導體產業鏈遭到明顯利空衝擊，投資人資產配置面臨直接的下行風險與調節壓力。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察美股科技巨頭股價能否止跌回穩，以及費城半導體指數的支撐力道。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QWHBweWVicWU0am5ULXAtRnFUN2ZIcDdqMHF2akxRNEZTazh4WTlfOGJrSng4U2ZZZjFVWHktSUZiMnNoQjZKa2VkaTllSkNhazgxOXh6ZmlTMkJUMmJV0gFkQVVfeXFMTVhSRjQ3dS0xQkpjMzJ2RFdoay1DOTBHMmJCbmpzVkdySENYLXNVMEh2YnlTUnUyUUUwR095dGs0U0dodmtzTVRKV0NLV3drUjZ0bU1uVnpTOHBUTHYtNHNqbER3OA?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>世界大事</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>輝達（Nvidia）合作夥伴Megaspeed因前高層緋聞遭美方列入黑名單</h3>
+          <div class="meta">BBC 中文網</div>
+          <p>Megaspeed前高層與輝達執行長黃仁勳的緋聞曝光後，該企業被指控走私AI晶片至中國並遭美方制裁。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>Megaspeed的一名前高層與輝達執行長黃仁勳的婚外情緋聞遭到曝光。隨後，該企業被指控非法將AI晶片輸送至中國，因而被美國政府列入黑名單。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：Megaspeed將面臨美國政府的嚴格調查與業務停擺，輝達的供應鏈夥伴審查機制與商譽也將受到市場高度檢視與質疑。(b) 中長期影響：美國監管機構可能進一步收緊對AI晶片出口與轉口貿易的審查，促使半導體產業全面升級供應鏈追蹤與合規管理。(c) 受影響的對象或層面：半導體供應鏈與政策法規面臨利空衝擊，市場對AI晶片出口管制的執行力度信心將重新評估。</p>
+          <p><b>接下來該觀察：</b>觀察美國商務部對Megaspeed案的進一步制裁細節，以及輝達官方對供應鏈控管的應對措施。</p>
+          <p class="sources-line">原文連結：<a href="https://www.bbc.com/zhongwen/articles/c804wekz407ko/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC 中文網</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+
+  <div class="colophon">
+    <span>每日情報 · 私人情報摘要，不對外公開發布</span>
+    <span>由 Gemini 分析生成 · 內容僅供參考</span>
+  </div>
+
+</div>
+</body>
+</html>

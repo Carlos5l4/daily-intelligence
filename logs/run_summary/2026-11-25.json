@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-25",
+  "run_at": "2026-11-25T00:26:11.662026+00:00",
+  "status": "SUCCESS",
+  "failed_step": null,
+  "sources": {
+    "attempted": 19,
+    "succeeded": 18,
+    "failed": 1,
+    "failures": [
+      {
+        "name": "Hacker News (Front Page)",
+        "error": "連線失敗: 502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage?description=0&count=30"
+      }
+    ]
+  },
+  "pipeline": {
+    "raw_articles_fetched": 2122,
+    "after_recency_and_dedupe": 295,
+    "stage1_kept": 191,
+    "stage1_dropped": 104,
+    "news_clusters": 133,
+    "stage2_analyzed": 13,
+    "final_brief_items": 13
+  },
+  "gemini_usage": {
+    "stage1_total_tokens": 58223,
+    "stage2_total_tokens": 20076
+  },
+  "html_generated": true,
+  "line_sent": true
+}
