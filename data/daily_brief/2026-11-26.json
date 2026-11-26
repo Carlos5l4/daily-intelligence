@@ -1,0 +1,402 @@
+{
+  "date": "2026-11-26",
+  "issue_number": 1,
+  "generated_at": "2026-11-26T00:24:03.040925+00:00",
+  "today_in_30_seconds": "台股今（今日）遭遇黑色星期五洗禮，單日暴跌並現百檔跌停，外資狂砍千億元大舉出逃，新台幣收盤更貶破33元大關，爆出歷史第三大成交量，市場恐慌情緒沸騰。但在全面崩跌的慘烈殺盤中，外資卻逆勢押寶特定個股；而台指期夜盤隨後更上演驚天大逆轉，從盤中大跌逾兩千點的絕境中急拉，終場逆勢收紅上漲274點，多空交戰極為劇烈。",
+  "top3_item_ids": [
+    "c090",
+    "c134",
+    "c094"
+  ],
+  "items": [
+    {
+      "item_id": "c090",
+      "cluster_id": "c090",
+      "category": "markets_economy",
+      "headline": "台股遭遇重挫出現百檔跌停，外資單日大舉砍倉1,236億元，但逆勢買超特定個股2.47萬張。",
+      "one_sentence_summary": "台股單日暴跌並現百檔跌停，外資大砍千億元卻逆勢押寶特定個股。",
+      "what_happened": "台股盤面遭遇暴跌，市場出現百檔股票跌停的慘況。外資單日大幅賣超台股達1,236億元，但同時逆勢買超某一檔個股高達2.47萬張。",
+      "why_it_matters": "外資在台股大跌之際進行超大額度的資金調節與結構性調整，顯示市場資金正歷經劇烈洗牌，對整體台股大盤走勢與投資人信心帶來顯著衝擊。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，散戶與融資維持率偏低的投資人將面臨嚴重的流動性與斷頭壓力，市場恐慌情緒短時間內難以消散。(b) 中長期影響：若外資持續大幅賣超，台股大盤與費城半導體指數連動的科技權值股將承受長期評價下修壓力，台股籌碼面需要更長時間沉澱。(c) 受影響對象或層面：市場信心與一般投資人面臨極大利空打擊；台股大盤與外資動向呈現高度利空格局。",
+      "what_to_watch_next": "接下來應密切觀察外資是否持續匯出與連續賣超，以及台股大盤成交量與融資維持率的變化。",
+      "importance_score": 87.5,
+      "personal_relevance_score": 100,
+      "keywords": [
+        "台股暴跌",
+        "外資賣超",
+        "跌停",
+        "費城半導體指數",
+        "台股大盤"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 台股(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQW5GY3BlbUtxSWFZcHp5Rl9XX1d4SFBNTllYVDB1ZGxjS1hydWxMSmczcXNpQ0I0LWZFc3dpQ2NDOVdObjdBNFlwbkZsTy1rNW1USHZ0d2xEemZVWnpv0gFkQVVfeXFMTUE2a0UwTURra0tqTkhEQXpsaVFQNHVwRjZJQ3VweE1VdVFfSm0zNVMwWl9BYzREMzZxVDN6N1FlT2VzaUVTZEwwNnpMZ0tNR1RXdlFmQ1Fub21BTmlCUTJ6WDI1ZQ?oc=5",
+          "published_at": "2026-11-25T08:46:20+00:00"
+        },
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCSlJXZWJrdmhEZUZiTEUxejFNdWtRb2pTTEFmLWRMMlMyWEpXSUJmbDRXQXJUOE1udjlVdVJBQ1NlYUEzUzlDLXdiQnFjX1FUTVAyZ0JicExrQdIBX0FVX3lxTE9RNDlwclo4LUtRcnR3U25SYWVlWnRBOUpMLTk0eE8wRXZGY055WkhHYTdzNFBLcjF2c2ZwZ0JVWEt0emlQOWtxRC1hSkJCeGtZRkJLc1JReHFFd2piRVAw?oc=5",
+          "published_at": "2026-11-25T10:00:52+00:00"
+        },
+        {
+          "name": "Google News - 國際焦點(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xa3dPaWxaeE1JSmpWaXluZUd3NVpaX1RPY1otd2ZYQXFsdzU0c0lVMm9mTmFjaUNHYlJkMnY5YXBDalJyeVdHZVNpRXI4bndZbGtkNTYxcnJXUmc5Zmc?oc=5",
+          "published_at": "2026-11-25T09:51:00+00:00"
+        }
+      ],
+      "is_top3": true
+    },
+    {
+      "item_id": "c134",
+      "cluster_id": "c134",
+      "category": "markets_economy",
+      "headline": "利空夾擊致外資出逃，新台幣收盤貶破33元並爆出史上第三大成交量",
+      "one_sentence_summary": "新台幣收盤貶破33元大關，並爆出歷史第三大成交量，顯示外資明顯出逃。",
+      "what_happened": "受到利空因素夾擊，外資大量匯出，導致新台幣收盤貶破33元整數關卡。同時，外匯市場爆出史上第三大的成交量。",
+      "why_it_matters": "新台幣重貶且爆出巨量外逃，反映台股與整體台灣金融市場面臨沈重的資金外流壓力，對資本市場信心與匯率穩定造成直接衝擊。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，外資持股比例較高的權值股與台股大盤將承受直接的下行與資金流出壓力，進口商購匯成本增加。(b) 中長期影響：若資金持續外逃導致台幣長期走弱，將加劇國內輸入性通膨壓力，並影響外資對台股的配置意願。(c) 受影響的對象或層面：外資、台股與美股投資人的資金配置信心受到利空衝擊，屬於整體市場與匯市的利空發展。",
+      "what_to_watch_next": "觀察外資後續流向、台幣匯率防守價位及台股大盤成交量變化。",
+      "importance_score": 79.0,
+      "personal_relevance_score": 100,
+      "keywords": [
+        "新台幣貶值",
+        "外資出逃",
+        "台股大盤",
+        "匯市"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wN3U2S1dUeG5zZjRtc1d2cDRhLVc3R29XZGlib1VHdUdTRzFoNy1EdC1DMkdMTTdyaVFZSE5uS1VZeDdXNEdyRnBwcXhxSEhlMFlpM004RTZnQdIBX0FVX3lxTE4wQWEyQ0RXVlJxWXFVYm00eFJQRTN2WnY2OE5nU0kxVlJUckdzRkt1V21mbW9xVG5SVDBNSjdNck9ZSERyN0Z1cXBEQUtKXzZIMExvdERKQzJrR0Z5M0c4?oc=5",
+          "published_at": "2026-11-25T10:21:46+00:00"
+        },
+        {
+          "name": "Google News - 國際焦點(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RYXRfc2hwaFZhNDVVaDlrclFxSjdva1pHU2F0VHFPT2FwZTB5VC1iVUNEMWVHclZxMkJwUnRIWms4ZXVHMzdlaWpLdmlKSnJyeXRPWFpjaVhsd1lDaHc?oc=5",
+          "published_at": "2026-11-25T10:14:00+00:00"
+        }
+      ],
+      "is_top3": true
+    },
+    {
+      "item_id": "c094",
+      "cluster_id": "c094",
+      "category": "markets_economy",
+      "headline": "台指期夜盤出現大V轉，從大跌逾兩千點逆勢收漲",
+      "one_sentence_summary": "台指期夜盤經歷劇烈震盪，從大跌超過兩千點逆勢反轉收紅上漲274點。",
+      "what_happened": "台指期夜盤在交易過程中遭遇劇烈跌幅，一度下跌超過2000點。隨後盤勢出現大幅V型反轉，終場逆勢上漲274點，引發市場與股民熱烈討論。",
+      "why_it_matters": "這反映出台指期夜盤短線多空交戰極為激烈，市場情緒在恐慌殺盤與逢低承接之間快速擺盪。這種極端波動直接牽動投資人的持股信心與資金配置策略。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，散戶與法人投資人的短線避險情緒將顯著升溫，期權市場的波動率可能維持高檔，短線當沖與逢低搶短的資金博弈會更加劇烈。(b) 中長期影響：若此類V轉型態被視為築底訊號，半年到一年後有助於穩定市場信心，吸引保守資金重新回流台股。(c) 受影響對象與層面：台股市場信心與散戶/法人投資人面臨利多與利空交織的中性偏多影響，直接牽動台股大盤與衍生性金融商品的交易動能。",
+      "what_to_watch_next": "接下來應持續觀察台股現貨開盤後的續航力以及夜盤籌碼的實際流向。",
+      "importance_score": 69.0,
+      "personal_relevance_score": 100,
+      "keywords": [
+        "台指期夜盤",
+        "V轉",
+        "台股雜談",
+        "股市動態"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 台股(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FOFU5VGI3eHpTb283aEhOUkR0ZzFrWmVzZngzNjlFOUZQeXZ4bmEyREsyWjJGTTNyTWtQOS1GSTQyQzhVMVlQd3RsZ2l1c1NYRUFMaTE2Q2FMdmY1REYtZEU2SVFaVDhKNlp6NUZDWWVRYzA?oc=5",
+          "published_at": "2026-11-25T23:46:51+00:00"
+        }
+      ],
+      "is_top3": true
+    },
+    {
+      "item_id": "c091",
+      "cluster_id": "c091",
+      "category": "markets_economy",
+      "headline": "川普發言引發市場震動，美股電子盤、黃金與台指期夜盤同步下跌",
+      "one_sentence_summary": "川普發言導致美股電子盤、黃金與台指期夜盤同步走跌。",
+      "what_happened": "美國總統當選人川普公開發表談話，隨後引發金融市場反應。美股電子盤、黃金價格以及台指期夜盤皆出現顯著下跌。",
+      "why_it_matters": "政治人物的公開言論往往牽動總體經濟預期與市場風險偏好，川普的發言直接對全球資本市場的短期信心造成衝擊，引發避險資產與主要指數期貨的波動。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，美股及台股大盤、費城半導體指數等風險資產將承受較大賣壓，市場波動度顯著增加，投資人信心轉趨保守。(b) 中長期影響：若川普後續政策方向明確，將持續左右全球供應鏈布局與外資資金流向，牽動台美股市的中期走勢。(c) 受影響的對象或層面：市場信心與投資人資產配置受到直接利空衝擊，特別是參與台美股與期貨交易的投資人需密切控管風險。",
+      "what_to_watch_next": "觀察川普後續政策談話以及美股與台指期夜盤的跌勢是否止穩、外資動向與費城半導體指數的表現。",
+      "importance_score": 68.5,
+      "personal_relevance_score": 100,
+      "keywords": [
+        "川普",
+        "美股電子盤",
+        "黃金",
+        "台指期夜盤",
+        "市場信心"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 台股(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySHp5V1hPNlI3UTVJcFo3YmFCUzJWcFJrV1lrQnk0R256eWJEZG5hNVlva1Q3N0wweWVhSlFvUFZqSE9XRkdXQnktVThIX3JwLXBnTVlnZlAzdDjSAWBBVV95cUxOOWZVZW1ObmNXdnpaOXJIM0VMaTFyd21COVozaGN5OXlZOVV6OUVmMTFZV3RuRk56b2FVS3FWaDB5blRsZ05KMlhIcUlHbmdBNnBveUhmdHdjSGZwZzctWWo?oc=5",
+          "published_at": "2026-11-25T13:04:54+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c120",
+      "cluster_id": "c120",
+      "category": "restaurant_retail",
+      "headline": "全家餐飲舉辦法人說明會，睽違四年推出全新品牌「豐島拉麵」，並看好其成為下一個大戶屋",
+      "one_sentence_summary": "全家餐飲舉辦法說會，睽違四年推出新餐飲品牌豐島拉麵。",
+      "what_happened": "全家餐飲舉辦法人說明會，宣布睽違四年再度推出全新品牌「豐島拉麵」。公司對此新品牌寄予厚望，看好其未來能成為繼大戶屋之後的下一個主力大戶品牌。",
+      "why_it_matters": "對連鎖餐飲產業而言，大型餐飲集團持續孵化新品牌並尋找第二成長曲線，是維持營收成長與分散單一品牌風險的關鍵策略。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，豐島拉麵的開幕與首波行銷活動將吸引餐飲市場與消費者的目光，並為全家餐飲帶來話題與初期營收貢獻。(b) 中長期影響：半年到一年後，若豐島拉麵的營運模式成功複製並穩定獲利，將驗證全家餐飲的多品牌拓展能力，進一步推升集團整體營運規模。(c) 受影響的對象或層面：消費者將獲得新的餐飲選擇，對連鎖餐飲產業與全家餐飲的市場信心則偏向利多，有助於帶動相關類股的市場關注度。",
+      "what_to_watch_next": "觀察豐島拉麵開幕後的實際營收表現、客單價以及後續的展店擴張計畫。",
+      "importance_score": 65.0,
+      "personal_relevance_score": 95,
+      "keywords": [
+        "全家餐飲",
+        "法說會",
+        "豐島拉麵",
+        "大戶屋",
+        "新品牌"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zRU9jVXFscUx5alB0NlA2ZGZKS1FtaE9tOFBPVDEwZ280Vm45V0dwWEV3MTBKblNUWDBEbE8wYnRlZnFLek8zalBHenBnRjc0ems1aG1lRVMtQdIBX0FVX3lxTFBXSE9YR1lPdjNrN2JsV1Q4MUh2eTc2UUp1cW9tRUd6N0tBUGV4SXFHME8zalBpOEI1TllCcC1TTVNVOUdGbjV3Q05EYTJwbmlxUlJkZ0l6dVU3UXo2TUxR?oc=5",
+          "published_at": "2026-11-25T09:29:21+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c125",
+      "cluster_id": "c125",
+      "category": "restaurant_retail",
+      "headline": "王品舉辦法人說明會公布營運成果，旗下有八大品牌單月營收破億元，並計畫於明年再培育三大成長引擎",
+      "one_sentence_summary": "王品法說會宣布八大品牌月營收破億，並規劃明年培育三大成長引擎。",
+      "what_happened": "王品集團舉辦法人說明會，對外公布營運表現，目前旗下已有八大品牌的單月營收突破億元大關。同時，經營團隊也預告將在明年積極培育三大全新的成長引擎以推動業務擴展。",
+      "why_it_matters": "這反映出連鎖餐飲龍頭在規模化經營與多品牌策略上的成效，顯示其具備持續孵化熱門品牌並維持營收動能的能力，是評估餐飲零售產業景氣與龍頭競爭力的重要指標。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，王品集團的擴張腳步與新品牌的籌備動態將直接帶動相關餐飲供應鏈及店面商場租賃需求，供應商與商場房東將先感受到實質營收貢獻。(b) 中長期影響：半年到一年後，若三大成長引擎順利發酵，將進一步鞏固其在餐飲市場的市佔率，並可能帶動同業加速多品牌布局或數位轉型以應對競爭。(c) 受影響的對象或層面：產業與供應鏈面臨利多格局，連鎖餐飲同業面臨更大的市場競爭壓力；同時對內部的品牌管理與人力資源（HR）編制也將帶來人才擴編與教育訓練制度升級的需求。",
+      "what_to_watch_next": "觀察王品明年三大成長引擎的實際推出進度及其營收貢獻佔比。",
+      "importance_score": 63.0,
+      "personal_relevance_score": 95,
+      "keywords": [
+        "王品",
+        "法說會",
+        "連鎖餐飲",
+        "營收動能",
+        "多品牌策略"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX1k2Rkt0TE5Gcmtic2NIUjRubDBKOXQ1dzlqWlZMdmRYWVRHQ2VSWVh6LTl2SGxYaTFCUXV2bURLZm9PSllwdkloQmQtcFRrWnQ2T05HT25zMm9qWUhNX3dPb3VVRVpET0M1R3ByS2x5NXF4dFZyMTJldVR6ZnR2Zy1B?oc=5",
+          "published_at": "2026-11-25T10:26:47+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c113",
+      "cluster_id": "c113",
+      "category": "restaurant_retail",
+      "headline": "2026連鎖業創新邁向生態經濟，連鎖品牌未來獎共33家業者獲獎",
+      "one_sentence_summary": "2026年連鎖品牌未來獎揭曉，共有33家業者因推動生態經濟創新而獲獎。",
+      "what_happened": "經濟日報報導2026連鎖業創新邁向生態經濟，並舉行「連鎖品牌未來獎」，最終有33家業者獲得此獎項。該獎項聚焦於連鎖產業的創新發展，突顯生態經濟轉型的趨勢。",
+      "why_it_matters": "這反映出連鎖餐飲與零售產業正朝向「生態經濟」轉型，不再僅限於傳統的單店經營或規模擴張，而是強調跨界整合與永續創新。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，獲獎的33家連鎖品牌將會擴大宣傳其創新成果，吸引加盟主與消費者的目光，並在同業間掀起一股效仿生態經濟模式的風潮。(b) 中長期影響：半年到一年後，此趨勢將迫使更多連鎖零售與餐飲業者加速數位轉型與供應鏈整合，否則將在市場競爭中被邊緣化。(c) 受影響的對象或層面：產業與供應鏈面臨轉型利多，促使連鎖總部必須升級人才培訓與自動化工具應用以符合生態經濟需求。",
+      "what_to_watch_next": "觀察獲獎企業在接下來半年內實際落實生態經濟的具體營運成效與商業模式。",
+      "importance_score": 62.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "連鎖品牌未來獎",
+        "生態經濟",
+        "連鎖業創新",
+        "零售產業趨勢"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42eVJuMl90Yk5UM1RQV0NZYk5mcTJmSXkwbEluQlpabWZ1U1Jsdm5UbkhPUzhTQ0lFTlZmTGUtSHhqcmVPcUJEdDE1LXlnNGlLVnhVejVOMER6Z2c0ekJTckhjazJPaEVIWndyd21LMVdOM1JCVVpNejJvODEzQQ?oc=5",
+          "published_at": "2026-11-25T18:18:39+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c135",
+      "cluster_id": "c135",
+      "category": "restaurant_retail",
+      "headline": "新竹消費力強勁：遠東巨城購物中心逾三成品牌營收稱霸全台，明年營收目標挑戰200億元",
+      "one_sentence_summary": "新竹巨城購物中心展現強大消費力，逾三成品牌營收稱霸全台，明年力拼突破200億元大關。",
+      "what_happened": "根據經濟日報報導，新竹遠東巨城購物中心的館內品牌中，有超過三成品牌的單店營收表現拿下全台第一。該商場並設定了明年營收突破200億元整體目標。",
+      "why_it_matters": "這反映出特定區域型商場透過精準的品牌定位與在地消費力結合，能創造出超越一線都會區的驚人零售產值，是觀察台灣連鎖零售與餐飲實體通路績效的重要指標。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，進駐巨城的高績效餐飲與零售品牌將面臨更強的營收壓力與備貨需求，並可能在年底至春節檔期加大行銷與人力投入。(b) 中長期影響：半年到一年後，若商場朝200億元目標邁進，將吸引更多一線連鎖品牌爭相進駐爭取櫃位，進一步推升該商場的議價能力與租金水準。(c) 受影響的對象或層面：連鎖餐飲與零售產業鏈的實體通路營運表現獲得利多支持，同時新竹地區的內需消費市場信心與零售商場競爭態勢將持續升溫。",
+      "what_to_watch_next": "觀察巨城購物中心明年的實際營收達成率以及館內餐飲與零售品牌的櫃位調整動向。",
+      "importance_score": 61.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "新竹巨城",
+        "零售通路",
+        "連鎖餐飲",
+        "消費力",
+        "營收表現"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16ckI1Ql9MM29lUTYwVHBrOVBneXJlaVYzcTNjX2ZMQkt6MTFyQTJYRVp4OUNsQnhKWUs0czRwRGM1LWszUXY0OTBnZkYyZUlLeVFuX2RDa3VNWHBHNFF5TVFFSHN6NTdrUXZKRTNiVGFTWW43eXdjNnQ3QdIBX0FVX3lxTE1kTmJGSFpocW1RamRTSEdjSUpPdkRLRUh5WE5fdm9NRGZENlpBeEFkZHh3cTVMRC14a1NCS210VXNDX3UtN05XamtxQ1Flb21iWHc4VkN2WlpyeHBiM01B?oc=5",
+          "published_at": "2026-11-25T05:09:33+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c083",
+      "cluster_id": "c083",
+      "category": "ai_technology",
+      "headline": "OpenAI急呼籲設定前沿AI共同上限，矽谷巨頭為何集體踩煞車？",
+      "one_sentence_summary": "前沿AI展現強大突破後，打造者紛紛示警並提議設下發展上限。",
+      "what_happened": "在短短不到一週內，Anthropic數學家與Claude共同證出黎曼猜想，OpenAI模型也成功找出1808年素描本的作者。然而，打造這些AI的人隨即接連示警，甚至有人提議為AI發展設下共同上限。",
+      "why_it_matters": "這反映出前沿AI的發展速度與能力已觸及令開發者感到憂慮的臨界點，促使科技巨頭開始正視人類可能失控的風險，並對AI治理採取更為審慎的態度。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，AI研發企業將面臨更嚴格的自我審查與輿論壓力，產業內部對於「安全性優先」或「速度優先」的路線爭辯將白熱化。(b) 中長期影響：半年到一年後，若各大巨頭達成共識設立發展上限，可能導致前沿AI模型的迭代速度放緩，並促使各國政府加快推動具強制力的AI監管法規。(c) 受影響的對象或層面：政策法規面臨趨嚴的利空壓力，研發步調受限；整體產業與市場信心則轉趨中性，需重新評估技術突破與失控風險之間的平衡。",
+      "what_to_watch_next": "觀察矽谷科技巨頭是否能就「前沿AI共同上限」達成具體協議或實質約束規範。",
+      "importance_score": 60.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI安全",
+        "黎曼猜想",
+        "矽谷巨頭"
+      ],
+      "sources": [
+        {
+          "name": "The News Lens 關鍵評論網",
+          "url": "https://www.thenewslens.com/article/271329",
+          "published_at": "2026-11-25T09:30:00+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c122",
+      "cluster_id": "c122",
+      "category": "hr_organization",
+      "headline": "亞洲大學經管系攜手18家指標企業推動產學育才，讓學生在畢業前就能啟動職涯",
+      "one_sentence_summary": "亞洲大學經管系與18家企業合作，推動在學學生提前接軌職場的育才計畫。",
+      "what_happened": "亞洲大學經管系與18家指標企業合作展開育才計畫。此計畫強調職涯起跑不必等到畢業，透過產學合作培育人才。",
+      "why_it_matters": "反映出高等教育與產業端正加速結合，透過提早佈局解決零售與餐飲等產業面臨的人才斷層問題，有助於企業更早鎖定並培訓所需人力。",
+      "potential_impact": "(a) 短期影響：參與計畫的18家指標企業將能優先接觸並招募亞大經管系的學生，開始進行實習或預先培訓。(b) 中長期影響：若此模式擴大，將改變傳統大專院校的教育與實習時程，促使更多連鎖餐飲與零售企業建立早期校園招募管道。(c) 受影響的對象或層面：連鎖餐飲/零售產業的人力資源招募模式轉為利多，有助於降低企業的新進人員培訓成本與流動率。",
+      "what_to_watch_next": "觀察這18家指標企業後續實際開出多少實習或就業職缺，以及學生的留任率表現。",
+      "importance_score": 58.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "產學合作",
+        "人才培育",
+        "校園招募",
+        "HRBP"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 餐飲業(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RUnFxSEdLb2hfY2FtaEdDMXVTeW5RRDltMlhERVJnd2Vrak1RUW1jUWhCai10d3QxNFI1eFVtT0prTUJhR042QWNkUEU1bG82XzFJS2N3?oc=5",
+          "published_at": "2026-11-25T09:16:51+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c145",
+      "cluster_id": "c145",
+      "category": "hr_organization",
+      "headline": "勞動部前官員謝宜容涉貪案判刑四年半定讞，勞動部依法予以免職",
+      "one_sentence_summary": "勞動部前官員謝宜容涉貪案判刑四年半定讞，勞動部依法執行免職。",
+      "what_happened": "前勞動部官員謝宜容涉嫌貪污案，經法院審理後判處有期徒刑四年半定讞。對此，勞動部表示將依據相關法律規定，對其做出免職處分。",
+      "why_it_matters": "此事件涉及高階公務人員的貪腐與司法判決，直接衝擊勞動部作為勞動權益主管機關的公信力與內部治理形象。",
+      "potential_impact": "(a) 短期影響：勞動部需迅速完成行政免職程序，並對外說明後續人事與內部稽核作為，以平息輿論對公部門清廉度的質疑。(b) 中長期影響：此案將成為政府機關強化公務員倫理、防範貪瀆風險及落實內部稽查的重要警惕案例，有助於推動更嚴格的職場規範。(c) 受影響的對象或層面：政策法規與公務機關形象受負面衝擊，對整體政府治理與職場法遵意識產生中長期正面警惕效果。",
+      "what_to_watch_next": "觀察勞動部針對此案後續的行政懲處擴大範圍及內部防弊機制落實情形。",
+      "importance_score": 58.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "謝宜容",
+        "涉貪案",
+        "勞動部",
+        "免職"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 勞基法(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xMEUtc2taOVlDMm9zV3lhMnR4N295bHpmMUxlWF9kUF9hUkJOMnViMnFNV1MtVWQ0LTNWUzVGd1lzNHJJZnQ3Q3BoUHhETC1LdnV5TlRSS0RPaVNpMzQxV2dabXZQdGZtY0lFb25XMG9tQmVu?oc=5",
+          "published_at": "2026-11-25T10:40:18+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c146",
+      "cluster_id": "c146",
+      "category": "hr_organization",
+      "headline": "員工上班瀏覽求職網遭主管約談，挽留未果後主管態度秒變並要求儘速離職",
+      "one_sentence_summary": "員工上班看求職網遭主管約談，挽留不成反遭翻臉逼退。",
+      "what_happened": "一名員工在上班時間瀏覽求職網站，遭到同事通報或發現後被主管約談。在主管挽留失敗後，主管態度立刻翻臉，要求該員工趕快離開。",
+      "why_it_matters": "這反映出職場中內部人際信任的脆弱，以及主管面對員工有離職傾向時的情緒化反應與管理失能。",
+      "potential_impact": "(a) 短期影響：當事員工與主管之間的信任完全破裂，職場關係陷入對立，可能導致員工面臨被逼離職或立即交接的壓力。(b) 中長期影響：此類事件若在企業內部頻繁發生，將嚴重打擊員工安全感與組織士氣，導致內部告密文化盛行、人才加速流失。(c) 受影響的對象或層面：對內部人力資源管理與企業文化造成實質利空，凸顯出主管領導統御與危機處理能力的不足。",
+      "what_to_watch_next": "觀察該企業後續的人員流動率以及內部管理制度是否針對此類事件進行調整。",
+      "importance_score": 54.0,
+      "personal_relevance_score": 90,
+      "keywords": [
+        "職場人際",
+        "求職網",
+        "主管管理",
+        "離職潮",
+        "勞資關係"
+      ],
+      "sources": [
+        {
+          "name": "Google News - 勞基法(限定媒體)",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFdCZE5ZWWg4TVpvTmQwaXg0MEthT0lQS2tQd1pnMXJYaFZLZnNzRjFrbkVWa2FiMFZLVDZKaXptbnFsVmxaNDk0ejlvVFdJUXg3Ql8xZms1NVM1TTFvcXBRdTM2MHF6UVRWaDcyX1B3WEZXUGtuX2ZHQnRHUGFtYQ?oc=5",
+          "published_at": "2026-11-25T07:05:36+00:00"
+        }
+      ],
+      "is_top3": false
+    },
+    {
+      "item_id": "c002",
+      "cluster_id": "c002",
+      "category": "ai_technology",
+      "headline": "美國聯邦通信委員會（FCC）批准SpaceX在太空建置AI資料中心的計畫",
+      "one_sentence_summary": "美國聯邦通信委員會（FCC）正式批准SpaceX在太空部署AI資料中心的計畫。",
+      "what_happened": "美國聯邦通信委員會（FCC）批准了SpaceX在太空建立AI資料中心的計畫。在審查過程中，FCC駁回了反對者提出的主要擔憂（包括對科學研究的潛在威脅），理由是這些擔憂不在其監管權責範圍內。",
+      "why_it_matters": "此舉標誌著太空運算與AI基礎設施結合的重要里程碑，突破了傳統地面資料中心的地理與能源限制，開啟商業航太與AI算力結合的新監管先例。",
+      "potential_impact": "(a) 短期影響：接下來1-3個月內，太空產業與衛星通訊相關供應鏈將受到市場高度關注，SpaceX的合作夥伴與相關硬體供應商會先感受到題材熱度與資本市場的反應。(b) 中長期影響：半年到一年後，若技術驗證成功，將吸引更多科技巨頭投入太空運算，進一步改變全球AI算力基礎設施的佈局策略。(c) 受影響的對象或層面：產業/供應鏈與政策法規面臨利多帶動，而科學研究界則對太空干擾抱持擔憂，整體市場對太空科技與半導體應用的信心獲得提振。",
+      "what_to_watch_next": "觀察SpaceX太空AI資料中心的實際發射時程、技術落實進度，以及科學界後續的應對與法規訴訟動向。",
+      "importance_score": 72.0,
+      "personal_relevance_score": 85,
+      "keywords": [
+        "SpaceX",
+        "FCC",
+        "AI資料中心",
+        "太空運算"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+          "published_at": "2026-11-25T20:56:44+00:00"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+          "published_at": "2026-11-25T17:44:51+00:00"
+        }
+      ],
+      "is_top3": false
+    }
+  ],
+  "stats": {
+    "total_articles_collected": 2124,
+    "total_after_stage1": 198,
+    "total_selected": 13,
+    "estimated_reading_minutes": 6
+  },
+  "usage": {
+    "stage2_tokens_in": 12922,
+    "stage2_tokens_out": 5676,
+    "stage2_total_tokens": 18598
+  }
+}
