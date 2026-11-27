@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-27",
+  "run_at": "2026-11-27T00:23:14.170850+00:00",
+  "status": "SUCCESS",
+  "failed_step": null,
+  "sources": {
+    "attempted": 19,
+    "succeeded": 19,
+    "failed": 0,
+    "failures": []
+  },
+  "pipeline": {
+    "raw_articles_fetched": 2150,
+    "after_recency_and_dedupe": 252,
+    "stage1_kept": 143,
+    "stage1_dropped": 109,
+    "news_clusters": 100,
+    "stage2_analyzed": 13,
+    "final_brief_items": 13
+  },
+  "gemini_usage": {
+    "stage1_total_tokens": 54595,
+    "stage2_total_tokens": 18750
+  },
+  "html_generated": true,
+  "line_sent": true
+}
