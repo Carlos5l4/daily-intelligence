@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日情報 — 2026-11-28</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F3EEE1; --paper-dark: #EAE3D0; --ink: #201D18; --ink-soft: #4A453C;
+    --rule: #C9BFA5; --accent: #7A2A28; --accent-soft: #9C6B4E;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background: var(--paper-dark); color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif; -webkit-font-smoothing:antialiased; }
+  .sheet{ max-width: 900px; margin: 0 auto; background: var(--paper);
+    padding: 40px 48px 60px; box-shadow: 0 0 40px rgba(0,0,0,0.08); }
+
+  .masthead{ text-align:center; padding-bottom: 18px; }
+  .masthead .eyebrow-line{ display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; letter-spacing:0.08em; color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 14px; }
+  .masthead h1{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 54px;
+    letter-spacing: 0.02em; margin: 4px 0 6px; line-height:1; }
+  .masthead .subtitle{ font-style: italic; color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  .masthead .rules{ border: none; border-top: 3px solid var(--ink); margin: 0 0 3px; }
+  .masthead .rules.thin{ border-top: 1px solid var(--ink); margin-bottom: 0; }
+
+  .brief-box{ margin: 26px 0 34px; padding: 20px 24px;
+    border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--paper-dark); }
+  .brief-box .label{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 13px;
+    letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+  .brief-box p{ font-size: 17px; line-height:1.75; margin:0; }
+  .brief-box p::first-letter{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 46px;
+    float:left; line-height:0.8; padding-right:8px; padding-top:4px; color: var(--accent); }
+
+  .frontpage-label{ display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .frontpage-label h2{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 16px;
+    letter-spacing:0.1em; margin:0; color: var(--ink); }
+  .frontpage-label .line{ flex:1; border-top: 2px solid var(--ink); }
+  .frontpage-label .sub{ font-size:11.5px; color:var(--ink-soft); font-style:italic; white-space:nowrap; }
+
+  .top3-block{ padding-bottom: 24px; margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+  .top3-block:last-of-type{ border-bottom: 3px double var(--ink); margin-bottom: 36px; }
+  .pill-tag{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.02em;
+    color:#fff; background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 8px; }
+  .top3-block h2{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 24px; line-height:1.4; letter-spacing:0.01em; margin: 0 0 10px; }
+  .top3-block .score{ display:inline-block; font-size:12px; color:var(--ink-soft);
+    border:1px solid var(--rule); padding:2px 8px; margin-bottom: 12px; }
+  .top3-block p{ font-size:15px; line-height:1.75; margin: 0 0 10px; }
+  .top3-block .highlight{ font-size:15px; line-height:1.7; padding-left:14px;
+    border-left: 3px solid var(--accent-soft); color: var(--ink); margin-bottom:12px; }
+  .top3-block .highlight b{ color:var(--accent); font-style:normal; }
+  .top3-block .extra b{ font-weight:600; color: var(--accent); }
+  .top3-block .sources-line{ font-size:12px; color:var(--ink-soft); margin-top:6px; }
+  .sources-line a, .article .meta a{
+    color: var(--accent-soft); text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
+  }
+  .sources-line a:hover, .article .meta a:hover{ color: var(--accent); border-bottom-style: solid; }
+
+  .body-label{ text-align:center; margin: 6px 0 30px; }
+  .body-label span{ font-size:11px; letter-spacing:0.2em; color:var(--ink-soft);
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding: 4px 0; display:block; }
+
+  .category-block{ margin-bottom: 46px; }
+  .section-head{ background: var(--ink); color: var(--paper); padding: 11px 18px; margin-bottom: 20px; }
+  .section-head h2{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 20px;
+    letter-spacing: 0.1em; margin:0; }
+
+  .article-columns{ column-count: 2; column-gap: 34px; column-rule: 1px solid var(--rule); }
+  .article{ break-inside: avoid; margin-bottom: 20px; }
+  .article summary{ list-style:none; cursor:pointer; position:relative; padding-right:22px; }
+  .article summary::-webkit-details-marker{ display:none; }
+  .article summary::after{ content:"展開 ＋"; position:absolute; right:0; top:2px;
+    font-size:11px; color:var(--accent); white-space:nowrap; }
+  .article[open] summary::after{ content:"收合 －"; }
+  .article h3{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 16px; line-height:1.5; letter-spacing:0.01em; margin: 0 22px 5px 0; }
+  .article .meta{ font-size: 11px; color: var(--ink-soft); margin-bottom: 7px; }
+  .article summary p{ font-size: 13.5px; line-height:1.6; margin: 0 0 10px; color: var(--ink-soft); }
+  .article .expand-body{ margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+  .article .expand-body p{ font-size: 13.5px; line-height:1.65; margin: 0 0 8px; }
+  .article .expand-body b{ color: var(--accent); font-weight:600; }
+  .article .keywords{ font-size:11.5px; color:var(--ink-soft); margin-top:6px; }
+
+  .colophon{ margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--ink);
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--ink-soft); }
+
+  @media (max-width: 720px){
+    .sheet{ padding: 26px 20px 40px; } .masthead h1{ font-size: 38px; }
+    .article-columns{ column-count:1; } .colophon{ flex-direction:column; gap:4px; }
+    .frontpage-label .sub{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="eyebrow-line">
+      <span>第 001 期</span>
+      <span>PERSONAL DAILY INTELLIGENCE(每日情報)</span>
+      <span>2026年11月28日 星期六</span>
+    </div>
+    <h1>每日情報</h1>
+    <div class="subtitle">今天分析 231 則資訊，篩出 13 則值得你注意 · 預估閱讀時間 6 分鐘</div>
+    <hr class="rules"><hr class="rules thin">
+  </div>
+
+  <div class="brief-box">
+    <div class="label">今日三十秒</div>
+    <p>全球科技與AI浪潮正迎來劇烈變局。德國軟體巨頭思愛普為加速AI轉型，計畫大規模裁員至少一萬人；同時，網通大廠智邦宣布砸下320億元進行全球五地擴產，全力搶攻AI商機。而在資本市場上，黃仁勳戲劇性重返輝達執行長職位，更直接引發亞洲股市劇烈波動，再次突顯出亞洲經濟體對AI發展與輝達晶片的高度依賴。</p>
+  </div>
+
+  
+  <div class="frontpage-label">
+    <h2>頭版精選</h2>
+    <div class="line"></div>
+    <span class="sub">跨類別綜合評選，不重複出現於下方分類區塊</span>
+  </div>
+
+  
+  <div class="top3-block">
+    <span class="pill-tag">人力資源與組織管理</span>
+    <h2>德國軟體大廠思愛普（SAP）為推動AI轉型，計畫裁員至少1萬人</h2>
+    <span class="score">重要度 68 · 相關度 95</span>
+    <p>德國軟體大廠思愛普（SAP）傳出為了進行AI轉型，計畫裁員至少1萬人。相關消息由經濟日報報導。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：思愛普內部員工面臨直接失業與轉職壓力，企業內部人心浮動，人力資源部門需緊急處理大規模裁員與組織重整的溝通與資遣作業。(b) 中長期影響：軟體產業將加速以AI自動化工具取代傳統行政與開發人力，促使更多科技巨頭跟進調整組織編制，改變軟體業的雇用模式與成本結構。(c) 受影響的對象或層面：全球軟體產業從業人員面臨高度轉型與失業利空，而企業資本市場與投資人對加速導入AI的科技大廠則多持正面期待，帶動相關AI軟體應用供應鏈的評價表現。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察思愛普後續實際執行裁員的規模、時間表，以及AI轉型後對其財務報表與軟體產品線的實際成效。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVJ3T0dQa2NvOEphdG5VaU9YNlJVQlR2XzhrX3I3ZllRWjJ1MnZIRGMtTFdoUFRuWHNvMFFxQ1Jpa08wdUZDQVhXNU0tZXl2UHM1NDhnbHpuMlRldlM3eVA3dWJWdWk4YWJVLTNvMFM5eHlROU5zWXZzanE4T0o2MdIBX0FVX3lxTFBJQ1FRckRkQXRaa2U0T0RqcVBRT2Ryd3hxSWRTbng2bFJEVFFHZ2pkRkplTWc0YTlhYk93X2ZHNFMxTTcxeHp3V2Q0RFpoeDFfQlFCSThXamhvNHYxaFJv?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>黃仁勳復職輝達（Nvidia）執行長引發亞洲股市劇烈波動</h2>
+    <span class="score">重要度 66 · 相關度 95</span>
+    <p>黃仁勳戲劇性地重返輝達（Nvidia）執行長職位。此人事異動引發亞洲股市劇烈波動，並暴露出亞洲經濟體高度依賴AI產業與輝達的風險。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，亞洲股市的半導體與AI概念股將隨輝達高層動向出現劇烈震盪，投資人信心高度敏感。(b) 中長期影響：半年到一年後，若亞洲各經濟體仍無法降低對單一企業的依賴，區域內供應鏈將持續承受來自美國科技巨頭決策與人事變動的外部系統性風險。(c) 受影響的對象或層面：市場信心與產業供應鏈將受到顯著的利空與波動影響，特別是高度參與AI硬體製造的亞洲科技供應鏈面臨評價重估的壓力。</p>
+    <p class="extra"><b>接下來該觀察：</b>接下來應觀察輝達後續的營運策略調整，以及亞洲半導體與AI供應鏈股價隨之而來的波動與資金流向。</p>
+    <div class="sources-line">來源：<a href="https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC 中文網</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>智邦召開法說會宣布投入320億元，啟動全球五地大擴產以迎接AI商機</h2>
+    <span class="score">重要度 64 · 相關度 95</span>
+    <p>網通大廠智邦舉辦法人說明會，對外宣佈將投入新台幣320億元資金，在全球五個據點進行大規模擴產動作，主要目的為迎接強勁的AI相關商機。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：相關網通設備供應鏈與廠房擴建工程受惠廠商將率先感受到訂單與資本支出的增加，相關供應鏈股價可能受到激勵。(b) 中長期影響：隨著全球五地廠房陸續完工投產，智邦的產能規模與供應鏈韌性將大幅提升，有助於其在AI網通硬體市場取得更大的市佔率。(c) 受影響的對象或層面：主要對電子零組件產業鏈、網通設備市場及投資人信心帶來明確的利多影響，推升供應鏈整體景氣預期。</p>
+    <p class="extra"><b>接下來該觀察：</b>持續觀察智邦全球五地擴產的實際資本支出進度、產能開出時程以及後續的AI相關訂單轉換率。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE03R0hUVnM3R19iOTR4VzR2aW1FYm5JOGZ4cW5TZ2JUcXpvbFU3T3pNSUNYUFY0ckZlZHFBY2JHRzM5aDZLNUt4UzVBTW9Rc1dZRXhzanJEek9SakthUVY1T3gtN1RUYW5GXzlUZzl3YXdTZERtWHlmTkdidTDSAV9BVV95cUxQV1VyT3pyd2JhdzFvZkd6c0R0Mkp5M3JGQUx4alBBUWt6TXdmNDBTZFEwZ3I5NHdMc3M2VWVfNC1BZjFreEdITjB6VXlxeUVJTUZPYTE1aEFIa3R6LW9PUQ?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></div>
+  </div>
+  
+  
+
+  <div class="body-label"><span>以下為今日完整分類報導，不含上方頭版精選 · 點擊標題可展開完整分析</span></div>
+
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人力資源與組織管理</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>勞保局隨最低工資調整公告勞保與勞退級距修正</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>勞保局配合最低工資調整，正式公告勞保及勞退投保薪資級距修正。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>因應最低工資的調整，勞保局已正式公告進行勞保與勞退級距的修正作業。相關投保薪資分級表將配合政策進行對應的調整。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，各企業的人資與薪酬部門必須全面檢視並調整系統中的投保薪資級距，確保員工的勞保、勞退提繳金額符合最新法規，避免違規受罰。對於連鎖餐飲與零售等基層員工比較密集的產業，人事成本將立即面臨增加的壓力。(b) 中長期影響：半年到一年後，企業在人力成本的精算上會更為嚴格，可能加速推動自動化工具或優化排班系統以對衝上升的法定人事費用。(c) 受影響的對象或層面：受影響的對象主要為產業/供應鏈中的企業雇主與基層勞工，政策法規面則直接依循最低工資調整進行連動，對企業而言屬於人事成本增加的利空因素，對基層勞工則在勞退提繳與保費保障上有實質調整。</p>
+          <p><b>接下來該觀察：</b>觀察各企業針對人事成本上升的因應策略，以及後續是否有更多關於勞動成本檢討的政策討論。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1aYXFtTFFrMFFoU2t3dDlxTXlJT19CT0Y5OEtpWFhNREltblZyb3RpRE5CZVk2RVNLc254bjljNm43bUYxcjQ2aVNmQ2ozUHN6ZW5xdnpYMERUT1JBbloxTWN1Ymx4eVdoVGRURjNyck4zT3pLN21R0gFfQVVfeXFMUDFNSEtYODJKdFBMQmFpZnBmWE41M2t4cWhaNk83M0dId3kzV3lqLUhLTkU5VjZ4YVYzV29ZRThhRWI5Zlc2eU94anc5UWR1d3djVkQ4NE56Y3dka051Mjg?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>台塑企業再度獲得幸福企業「金獎」肯定，達成連續七年獲獎紀錄</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>台塑企業連續七年榮獲幸福企業金獎肯定。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>台塑企業在相關評選中，連續七年獲得幸福企業「金獎」榮譽。此訊息由相關媒體於2026年11月27日發布。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在接下來1-3個月內，台塑企業可藉此獲獎新聞進行內部員工士氣凝聚，並在校園徵才或對外招募時作為吸引求職者的宣傳亮點。(b) 中長期影響：半年到一年後，若能持續維持福利與制度優勢，有助於降低關鍵技術與管理人才的流失率，鞏固傳統製造業的人資競爭力。(c) 受影響的對象或層面：主要影響對象為求職者與企業內部員工，對勞動市場的雇主品牌形象帶來正面（利多）的示範效果。</p>
+          <p><b>接下來該觀察：</b>觀察台塑企業後續是否進一步推出具體的薪酬調整或教育訓練升級方案。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHVWlHSmtubi1idmotMUZiVldpS2tUd3N1NmFCcDZtRUI5MDVZbVg4VUdITEpFRGxXWktoR0thOFFtWU51YWwxTjVNQnptRlFY0gFWQVVfeXFMTVZSQmVtOGE1QlE1b1ZYUWp0V0c1by1oTjdTMlZpZV9CZmtwbDFUdmRPSlljaFZKODV0ME5LclhsVlNldF9NYTNvUXJlWkxNN3ZIcjQyZUE?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>鄧白氏第四季調查顯示台灣企業訂單與銷量預期回升但獲利信心逆勢下滑</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>鄧白氏Q4調查指出台灣企業訂單與銷量預期回升，但獲利信心卻逆勢下滑。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>根據鄧白氏發布的第四季調查結果，台灣企業在訂單與銷量方面的預期出現同步回升。然而，與此同時，企業對於獲利的信心卻呈現逆勢下滑的趨勢。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，零售與連鎖餐飲等第一線企業將持續感受到營收微增但毛利受到壓縮的壓力，成本控管與人力配置效率將成為經營首要任務。(b) 中長期影響：半年到一年後若此趨勢延續，企業可能被迫緊縮預算、放緩薪資調幅或精簡人力，進一步衝擊內部HR制度與教育訓練的資源投入。(c) 受影響的對象與層面：產業供應鏈與企業經營者的市場信心轉趨保守，屬於成本控管利空、利潤率中性偏空的影響。</p>
+          <p><b>接下來該觀察：</b>後續應觀察企業財報中的毛利率變化及下一季的景氣展望調查數據。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vRlg5c3k5aWYzT1Z1c2h0WEpoLURvcmNRSzZQOUl6aTM4VmgwQ0lRd3otSmF2N0xXRU5ndlhIaWl4RGIxRXE3cU5xMEFJNk9DanRtRGNqbmM?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人工智慧與科技</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>SessionGraph工具亮相，透過互動式圖表視覺化所有編碼代理工作階段</h3>
+          <div class="meta">Hacker News (Front Page)(科技社群論壇)</div>
+          <p>開發者推出名為SessionGraph的新工具，能將所有編碼代理（coding agent）的工作階段以互動式圖表視覺化呈現。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>開發者發布了名為SessionGraph的新工具，主要功能是將使用者所有的編碼代理（coding agent）工作階段整合，並在一個互動式圖表中進行視覺化呈現。這項工具已引起Hacker News社群的關注並登上首頁。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，軟體工程師與技術開發者會開始試用此工具來管理多個AI編碼工作階段，提升除錯與任務追蹤效率。(b) 中長期影響：如果這類視覺化管理工具普及，將改變開發者與AI協作的工作流程，促使更多整合型代理管理工具的出現。(c) 受影響的對象或層面：主要影響軟體開發人員與AI工具開發商，對整體AI Agent應用生態屬於利多，有助於降低開發者的多agent管理成本。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察該工具的開源採用率以及開發者社群對於互動式圖表功能的實際回饋。</p>
+          <p class="sources-line">原文連結：<a href="https://sessiongraph.ai/" target="_blank" rel="noopener">Hacker News (Front Page)(科技社群論壇)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>Google推出DeepCrossAttention技術，模型訓練速度提升高達3倍且品質相當</h3>
+          <div class="meta">Hacker News (Front Page)(科技社群論壇)</div>
+          <p>Google發表全新DeepCrossAttention技術，在維持模型品質的同時將訓練速度提升3倍。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>Google研究團隊推出了名為DeepCrossAttention的新技術。根據測試結果，該技術在達到與現有模型相當的品質時，運作速度最多可提升3倍。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，AI研發人員與雲端運算服務商將會關注該技術的程式碼開源進度或API釋出，評估其導入至現有工作流程的可行性以節省運算成本。(b) 中長期影響：半年到一年後，若此技術被廣泛應用，將大幅縮短AI模型的迭代週期，並加速各類自動化工具與AI Agent的開發進程。(c) 受影響的對象或層面：AI晶片與雲端運算供應商、AI模型開發商將面臨成本結構的改變，對整體AI產業技術發展為一大利多。</p>
+          <p><b>接下來該觀察：</b>觀察該技術是否會正式開源、整合至Google的主流AI開發框架，以及業界其他大廠的跟進速度。</p>
+          <p class="sources-line">原文連結：<a href="https://research.google/blog/supercharging-transformer-residual-connections/" target="_blank" rel="noopener">Hacker News (Front Page)(科技社群論壇)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>市場與總體經濟</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>外資本週自台股提款逾2800億元，僅特定個股逆勢獲買超逾7萬張</h3>
+          <div class="meta">Google News - 台股(限定媒體)</div>
+          <p>外資本週狂砍台股2818億元，但逆勢獨買單一標的逾7萬張。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>外資於本週大規模撤離台股，累計賣超金額高達2818億元。然而在此波大逃殺賣壓中，外資卻獨排眾議，單週狂買某檔特定個股超過7萬張。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：台股大盤指數承受沈重賣壓，短線波動加劇，市場恐慌情緒升高；而被外資逆勢買超的特定個股則有機會獲得籌碼支撐，逆勢表現。(b) 中長期影響：若外資持續撤資，將對台股流動性與評價面造成結構性壓力，迫使資金加速向具備防禦性或強勢題材的少數個股集中。(c) 受影響對象與層面：市場信心面遭受打擊（利空），台股加權指數與整體權值股面臨修正壓力（利空），而獲外資青睞的特定個股則享有籌碼優勢（利多）。</p>
+          <p><b>接下來該觀察：</b>觀察外資賣超力道是否趨緩，以及該檔被狂買逾7萬張的特定個股後續股價表現與持股續航力。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHWmhKR1h6VEhhWktUYjQwUEdxTTNTM2x3TWdGa2hkSG1YQzJJNDRfdE00dUplRGRJY2kzSE1ELVVvLUJVVDFoSl9KbFhyWERkRHY1WExXcG4?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>國安基金大舉敲進台積電激勵台股尾盤翻紅，法人樂觀預期下周重返4萬點</h3>
+          <div class="meta">Google News - 台股(限定媒體)</div>
+          <p>國安基金護盤台積電帶動台股尾盤翻紅，法人看好下周重返40K。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>國安基金在盤中大幅敲進台積電，帶動大盤尾盤急拉翻紅。樂觀派法人因此預期，台股下周有望重返40,000點大關。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，散戶與法人投資人的市場信心將獲得顯著提振，台積電及相關權值股的股價下檔將有強力支撐。(b) 中長期影響：若資金效應持續發酵，半年到一年後有助於吸引更多資金回流台股，推升整體資本市場的活躍度與評價水準。(c) 受影響的對象或層面：台股整體市場信心與權值股供應鏈明顯受惠，方向為偏多利多。</p>
+          <p><b>接下來該觀察：</b>接下來應密切觀察國安基金後續的資金動向以及台股能否如預期順利站穩40,000點大關。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U0NGaGs2NHNaTllqTk9Eby16Zng1cTJ6azIxa243VUpaMXJnOWxqSUhVV3FKRy05eG9TcnV4NTJNbnJ1S1Q2dkdWZlRUVWFr0gFWQVVfeXFMUGxHV0MyQ0d5aDJTOU5ZTkdZNEItYUlGRl94SzdHRmFFT1RhS1NtcENGRE95TU81eXRZQ2xJRng2cS0xR2Y0TWlNcWZLNVVsalREc1JaYlE?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>世界大事</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>路透社報導指出，川普透過新關稅施壓各國並劍指北京，意圖藉此重塑全球貿易秩序</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>川普政府透過祭出新關稅施壓各國並針對北京，企圖重塑全球貿易秩序。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>根據路透社報導，川普正透過實施新的關稅政策來對各國施壓，其核心目標直指北京當局。此舉顯示其意在藉由貿易手段重新形塑全球貿易秩序。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，全球貿易市場與出口導向國家的企業將首先感受到政策不確定性，供應鏈與出口報價可能出現波動。(b) 中長期影響：若關稅壁壘持續擴大，半年到一年後將迫使跨國企業加速進行供應鏈轉移與產地重組，全球貿易格局可能走向高度區域化。(c) 受影響的對象或層面：產業/供應鏈面臨成本上升的利空壓力；政策法規面臨貿易戰升級；市場信心則因地緣政治風險增高而波動。</p>
+          <p><b>接下來該觀察：</b>接下來應密切觀察美國正式關稅法案的細節、各國的具體反制措施，以及對全球股市與半導體等關鍵產業鏈的實質衝擊。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HS2lJN2l5T2lfVlRnVEpLMGlhV0wyN1V4QlBZcm5uQVM5UUdRM3ZDN1N4V0s4dTR2MkJySjY2V2JNRUhfZDNJZHF4NTVMcTYycS1ydEVWNjUwUdIBX0FVX3lxTE1FMV9uYWVjTWV6TVRQcjY1MkJta1VBX3FlYmJ4T2dldHRNa1lsbGMySlhucmQtRXg0bWNxNllkRnZiVHZYVXpEeEEwSTBtd19jNlNuSm1nRFJERUlORkFV?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>沙烏地阿拉伯煉油廠再度遭受攻擊推升國際油價，俄烏戰事蔓延至地中海引發義大利總理罕見發聲</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>沙國煉油廠遇襲致國際油價推升，俄烏戰火擴及地中海引發關注。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>沙烏地阿拉伯煉油廠再次遭到攻擊，導致國際油價連續多日遭到推升。同時，俄烏戰火延燒至地中海區域，引發義大利總理罕見公開發聲。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：國際油價在接下來1-3個月內將持續高檔震盪，直接推升全球運輸與石化成本，對資本市場與大宗商品投資人造成心理壓力。(b) 中長期影響：若中東供應鏈安全疑慮與地中海緊張局勢延續至半年或一年後，全球通膨壓力可能再次升溫，迫使各國央行調整貨幣政策，並加速企業與國家尋找替代能源。(c) 受影響的對象或層面：能源供應鏈面臨利空衝擊，市場信心轉趨保守；消費者將直接承受高油價帶來的物價上漲壓力；相關政策法規可能因應地緣政治危機而加強基礎設施防衛。</p>
+          <p><b>接下來該觀察：</b>觀察國際油價後續走勢、沙國煉油設施修復狀況及地中海區域局勢的進一步外交與軍事發展。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE93SE9pODRadXJya2VIeDFUMG9Kb1ZUS0JseF9UTjlZdUpYTkNNc29ndnlpbjVaNS1YaDk5UEZBSGRSeWNXaEc2ZG53Mk42Rmh3bjRxOUd6WDkzamc?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>烏克蘭首度運用雷射防空武器擊落俄羅斯噴射無人機</h3>
+          <div class="meta">自由時報即時新聞、Google News - 勞基法(限定媒體)</div>
+          <p>烏克蘭首次使用雷射防空武器成功擊落俄羅斯噴射無人機。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>烏克蘭的雷射防空武器系統取得了首次戰果，成功在戰場上擊落一架俄羅斯的噴射無人機。這是該項防空新技術在實際戰鬥環境中的首次有效應用紀錄。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：相關國防承包商與雷射防空技術研發企業將獲得市場與軍方的實戰數據驗證，相關防禦概念股或國防預算配置可能受到資金與政策短暫關注。(b) 中長期影響：隨著雷射武器攔截成本低、彈藥無限的優勢在實戰中獲得確認，各國軍方將加速編列預算採購與部署定向能防空系統，進一步改變不對稱作戰的成本結構。(c) 受影響的對象或層面：全球國防供應鏈與軍工產業將迎來技術迭代利多，特別是感測器、高功率雷射源及光電追蹤系統等供應商；同時也將迫使無人機戰術進行新一輪的技術對抗。</p>
+          <p><b>接下來該觀察：</b>觀察雷射防空系統在實戰中的部署規模擴大情況，以及相關軍工企業的技術商轉與訂單動態。</p>
+          <p class="sources-line">原文連結：<a href="https://news.ltn.com.tw/news/world/breakingnews/5655978" target="_blank" rel="noopener">自由時報即時新聞</a>、<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMmN2QzBfWGpWU0lYbVAxYUlweE55OV9fTXJLSzBTVkxuc3dac1o1ZHFRRVo5aEZtZ3BfTmhqUTlTb2RXVndNZzJMUVVJeG0tdHlZT2c4SlBmUQ?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+
+  <div class="colophon">
+    <span>每日情報 · 私人情報摘要，不對外公開發布</span>
+    <span>由 Gemini 分析生成 · 內容僅供參考</span>
+  </div>
+
+</div>
+</body>
+</html>
