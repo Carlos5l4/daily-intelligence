@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "run_at": "2026-11-30T00:22:49.705984+00:00",
+  "status": "SUCCESS",
+  "failed_step": null,
+  "sources": {
+    "attempted": 19,
+    "succeeded": 18,
+    "failed": 1,
+    "failures": [
+      {
+        "name": "Google News - 台股(限定媒體)",
+        "error": "連線失敗: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20%28site%3Acna.com.tw%20OR%20site%3Altn.com.tw%20OR%20site%3Audn.com%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      }
+    ]
+  },
+  "pipeline": {
+    "raw_articles_fetched": 2048,
+    "after_recency_and_dedupe": 146,
+    "stage1_kept": 58,
+    "stage1_dropped": 88,
+    "news_clusters": 52,
+    "stage2_analyzed": 13,
+    "final_brief_items": 13
+  },
+  "gemini_usage": {
+    "stage1_total_tokens": 31820,
+    "stage2_total_tokens": 18615
+  },
+  "html_generated": true,
+  "line_sent": true
+}
