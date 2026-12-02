@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "run_at": "2026-12-02T00:23:25.580157+00:00",
+  "run_at": "2026-12-02T09:52:35.227679+00:00",
   "status": "SUCCESS",
   "failed_step": null,
   "sources": {
@@ -10,22 +10,22 @@
     "failures": [
       {
         "name": "Hacker News (Front Page)",
-        "error": "連線失敗: HTTPSConnectionPool(host='hnrss.org', port=443): Read timed out. (read timeout=20)"
+        "error": "連線失敗: 502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage?description=0&count=30"
       }
     ]
   },
   "pipeline": {
-    "raw_articles_fetched": 2121,
-    "after_recency_and_dedupe": 270,
-    "stage1_kept": 208,
-    "stage1_dropped": 62,
-    "news_clusters": 154,
+    "raw_articles_fetched": 2135,
+    "after_recency_and_dedupe": 334,
+    "stage1_kept": 253,
+    "stage1_dropped": 81,
+    "news_clusters": 194,
     "stage2_analyzed": 13,
     "final_brief_items": 13
   },
   "gemini_usage": {
-    "stage1_total_tokens": 60420,
-    "stage2_total_tokens": 18426
+    "stage1_total_tokens": 75545,
+    "stage2_total_tokens": 18627
   },
   "html_generated": true,
   "line_sent": true
