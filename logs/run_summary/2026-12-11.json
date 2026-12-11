@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "run_at": "2026-12-11T00:23:58.638186+00:00",
+  "status": "SUCCESS",
+  "failed_step": null,
+  "sources": {
+    "attempted": 19,
+    "succeeded": 17,
+    "failed": 2,
+    "failures": [
+      {
+        "name": "Hacker News (Front Page)",
+        "error": "連線失敗: HTTPSConnectionPool(host='hnrss.org', port=443): Read timed out. (read timeout=20)"
+      },
+      {
+        "name": "Google News - 台股(限定媒體)",
+        "error": "連線失敗: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20%28site%3Acna.com.tw%20OR%20site%3Altn.com.tw%20OR%20site%3Audn.com%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      }
+    ]
+  },
+  "pipeline": {
+    "raw_articles_fetched": 2050,
+    "after_recency_and_dedupe": 271,
+    "stage1_kept": 190,
+    "stage1_dropped": 81,
+    "news_clusters": 147,
+    "stage2_analyzed": 13,
+    "final_brief_items": 13
+  },
+  "gemini_usage": {
+    "stage1_total_tokens": 60021,
+    "stage2_total_tokens": 20248
+  },
+  "html_generated": true,
+  "line_sent": true
+}
