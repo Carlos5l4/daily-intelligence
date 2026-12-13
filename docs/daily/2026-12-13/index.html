@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日情報 — 2026-12-13</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F3EEE1; --paper-dark: #EAE3D0; --ink: #201D18; --ink-soft: #4A453C;
+    --rule: #C9BFA5; --accent: #7A2A28; --accent-soft: #9C6B4E;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background: var(--paper-dark); color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif; -webkit-font-smoothing:antialiased; }
+  .sheet{ max-width: 900px; margin: 0 auto; background: var(--paper);
+    padding: 40px 48px 60px; box-shadow: 0 0 40px rgba(0,0,0,0.08); }
+
+  .masthead{ text-align:center; padding-bottom: 18px; }
+  .masthead .eyebrow-line{ display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; letter-spacing:0.08em; color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 14px; }
+  .masthead h1{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 54px;
+    letter-spacing: 0.02em; margin: 4px 0 6px; line-height:1; }
+  .masthead .subtitle{ font-style: italic; color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  .masthead .rules{ border: none; border-top: 3px solid var(--ink); margin: 0 0 3px; }
+  .masthead .rules.thin{ border-top: 1px solid var(--ink); margin-bottom: 0; }
+
+  .brief-box{ margin: 26px 0 34px; padding: 20px 24px;
+    border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--paper-dark); }
+  .brief-box .label{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 13px;
+    letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+  .brief-box p{ font-size: 17px; line-height:1.75; margin:0; }
+  .brief-box p::first-letter{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 46px;
+    float:left; line-height:0.8; padding-right:8px; padding-top:4px; color: var(--accent); }
+
+  .frontpage-label{ display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .frontpage-label h2{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 16px;
+    letter-spacing:0.1em; margin:0; color: var(--ink); }
+  .frontpage-label .line{ flex:1; border-top: 2px solid var(--ink); }
+  .frontpage-label .sub{ font-size:11.5px; color:var(--ink-soft); font-style:italic; white-space:nowrap; }
+
+  .top3-block{ padding-bottom: 24px; margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+  .top3-block:last-of-type{ border-bottom: 3px double var(--ink); margin-bottom: 36px; }
+  .pill-tag{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.02em;
+    color:#fff; background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 8px; }
+  .top3-block h2{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 24px; line-height:1.4; letter-spacing:0.01em; margin: 0 0 10px; }
+  .top3-block .score{ display:inline-block; font-size:12px; color:var(--ink-soft);
+    border:1px solid var(--rule); padding:2px 8px; margin-bottom: 12px; }
+  .top3-block p{ font-size:15px; line-height:1.75; margin: 0 0 10px; }
+  .top3-block .highlight{ font-size:15px; line-height:1.7; padding-left:14px;
+    border-left: 3px solid var(--accent-soft); color: var(--ink); margin-bottom:12px; }
+  .top3-block .highlight b{ color:var(--accent); font-style:normal; }
+  .top3-block .extra b{ font-weight:600; color: var(--accent); }
+  .top3-block .sources-line{ font-size:12px; color:var(--ink-soft); margin-top:6px; }
+  .sources-line a, .article .meta a{
+    color: var(--accent-soft); text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
+  }
+  .sources-line a:hover, .article .meta a:hover{ color: var(--accent); border-bottom-style: solid; }
+
+  .body-label{ text-align:center; margin: 6px 0 30px; }
+  .body-label span{ font-size:11px; letter-spacing:0.2em; color:var(--ink-soft);
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding: 4px 0; display:block; }
+
+  .category-block{ margin-bottom: 46px; }
+  .section-head{ background: var(--ink); color: var(--paper); padding: 11px 18px; margin-bottom: 20px; }
+  .section-head h2{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 20px;
+    letter-spacing: 0.1em; margin:0; }
+
+  .article-columns{ column-count: 2; column-gap: 34px; column-rule: 1px solid var(--rule); }
+  .article{ break-inside: avoid; margin-bottom: 20px; }
+  .article summary{ list-style:none; cursor:pointer; position:relative; padding-right:22px; }
+  .article summary::-webkit-details-marker{ display:none; }
+  .article summary::after{ content:"展開 ＋"; position:absolute; right:0; top:2px;
+    font-size:11px; color:var(--accent); white-space:nowrap; }
+  .article[open] summary::after{ content:"收合 －"; }
+  .article h3{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 16px; line-height:1.5; letter-spacing:0.01em; margin: 0 22px 5px 0; }
+  .article .meta{ font-size: 11px; color: var(--ink-soft); margin-bottom: 7px; }
+  .article summary p{ font-size: 13.5px; line-height:1.6; margin: 0 0 10px; color: var(--ink-soft); }
+  .article .expand-body{ margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+  .article .expand-body p{ font-size: 13.5px; line-height:1.65; margin: 0 0 8px; }
+  .article .expand-body b{ color: var(--accent); font-weight:600; }
+  .article .keywords{ font-size:11.5px; color:var(--ink-soft); margin-top:6px; }
+
+  .colophon{ margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--ink);
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--ink-soft); }
+
+  @media (max-width: 720px){
+    .sheet{ padding: 26px 20px 40px; } .masthead h1{ font-size: 38px; }
+    .article-columns{ column-count:1; } .colophon{ flex-direction:column; gap:4px; }
+    .frontpage-label .sub{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="eyebrow-line">
+      <span>第 001 期</span>
+      <span>PERSONAL DAILY INTELLIGENCE(每日情報)</span>
+      <span>2026年12月13日 星期日</span>
+    </div>
+    <h1>每日情報</h1>
+    <div class="subtitle">今天分析 173 則資訊，篩出 13 則值得你注意 · 預估閱讀時間 6 分鐘</div>
+    <hr class="rules"><hr class="rules thin">
+  </div>
+
+  <div class="brief-box">
+    <div class="label">今日三十秒</div>
+    <p>台股本週遭受重挫，指數大跌10.1%且周線翻黑，主因是AI融資疑慮增溫引發賣壓。針對市場高度依賴輝達黃仁勳的現象，財經專家謝金河指出，台廠必須正視蘋果與輝達供應鏈的毛利率變化與風險。而在民生與醫療方面，攸關醫護勞動權益的三班護病比已正式入法，醫學中心確定將在2027年5月率先實施，改善血汗醫護問題。</p>
+  </div>
+
+  
+  <div class="frontpage-label">
+    <h2>頭版精選</h2>
+    <div class="line"></div>
+    <span class="sub">跨類別綜合評選，不重複出現於下方分類區塊</span>
+  </div>
+
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>謝金河分析台股對輝達的依賴：從蘋果轉向輝達供應鏈的台廠毛利率變化</h2>
+    <span class="score">重要度 68 · 相關度 95</span>
+    <p>財經專家謝金河發表看法，指出台股目前高度依賴輝達執行長黃仁勳的動向。同時，他也分析了從過去蘋果（Apple）主導的時代到如今輝達（Nvidia）供應鏈交替過程中，台灣廠商在毛利率方面出現的驚人變化。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台股半導體與AI概念股將高度隨輝達的財報與黃仁勳言論波動，市場資金持續集中於AI相關供應鏈。(b) 中長期影響：半年到一年後，台廠在AI供應鏈中的毛利率表現將決定其獲利天花板，過度依賴單一巨頭的風險也將浮現。(c) 受影響的對象或層面：台股大盤指數與半導體供應鏈廠商的市場信心受到直接的結構性影響，呈現利多與集中化風險並存的方向。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察輝達後續財報表現、台廠供應鏈的毛利率實際變化數據，以及台股大盤與半導體族群的資金流向。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE93dUJRbUtnVGpsNUFTSUFHOFpOeHlOb1BjMUxfYlJDSzBqMzg0azVDQ2g5MUFaRUYyLVd4RG1zYkk3eWdnanVNSWZHaERvWVhkdnhIZXlkTjFMa2fSAWBBVV95cUxOUUdKZTZjMmVsa0NoYjF2dzhKSUZqVHdocUVoZlQwc1A2d1ZfWlBvZDhybGs0QUhXVDVuYkhfczFKejVmVzhqODJ1Tlg5OXg0eFF4M1ZGRUJSNTNWM2FZMDk?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>台股本周大跌10.1%周線翻黑，法人指出AI融資疑慮升溫使指數回測支撐</h2>
+    <span class="score">重要度 66 · 相關度 95</span>
+    <p>台股於本周大幅重挫10.1%，周線由紅翻黑。法人分析指出，市場對AI相關的融資疑慮增溫，導致台股目前正回探下方支撐水準。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，融資維持率過低的投資人將面臨斷頭壓力，台股與費城半導體指數高度連動的科技股將承受沈重的賣壓與籌碼清洗。(b) 中長期影響：半年到一年後，若AI族群融資徹底沉澱且基本面獲利跟上，市場將重回正軌；反之若融資續增而實質需求不如預期，震盪修正期將拉長。(c) 受影響對象或層面：台股與美股投資人的市場信心明顯轉趨保守（利空），科技供應鏈與融資水位高的個股面臨直接的修正壓力。</p>
+    <p class="extra"><b>接下來該觀察：</b>接下來應密切觀察台股融資餘額變化、融資維持率以及費城半導體指數能否守住關鍵技術支撐。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vZnd3SzVIOUl1dzhxZHpkcjZycXNrbUJWdVlobmdZYVlCSnNMc0VSLWNacjE3RjFrU2VMRC1JYzFmeFN3bmVTaVZYYnJDeWZp0gFWQVVfeXFMTW5kd2NDeGRiQnZoWXdpeEV4QTFOMVZ0SEJ2YzlzejF2THFndzgxTHhuWGsxd2FaYmxmTUlJZm9wUGZYV2FpRDhQM040cVNadWRkcC1zdGc?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">人力資源與組織管理</span>
+    <h2>衛福部宣佈三班護病比正式入法，醫學中心將於2027年5月率先上路</h2>
+    <span class="score">重要度 66 · 相關度 95</span>
+    <p>衛生福利部已將三班護病比正式入法。其中，醫學中心級別的醫療院所將於2027年5月率先上路實施。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：各大醫學中心的人力資源部門與護理部將開始檢視現有編制與離職率，針對2027年5月的上路期限進行人力盤點與招募規劃。(b) 中長期影響：隨著法規強制執行，醫院若面臨護理人力不足，可能被迫關床以符合護病比規定，進而影響醫療量能與營運成本，並加劇醫療產業的人才競逐戰。(c) 受影響的對象或層面：政策法規面臨重大變革，對醫療產業與醫院經營者屬營運成本增加的利空，對護理人員則是勞動條件改善的利多。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察各醫學中心後續的護理人員招募數據、離職率變化以及各層級醫院隨後的跟進時程。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKaV9mNHlvSU82LWtkWUV6R1FndHVJNVk0RWNFSTIxa09PcW5YeWlDdDFuSUZSR1h4TGhjYU5VVmxKYVpINHpCbXJYRzBoTDBNaTQtaDE1TFFCSm5ubDRV?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></div>
+  </div>
+  
+  
+
+  <div class="body-label"><span>以下為今日完整分類報導，不含上方頭版精選 · 點擊標題可展開完整分析</span></div>
+
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人力資源與組織管理</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>救護車公司因未支付24小時待命加班費遭離職員工提告，法院判決須賠償167萬元</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>救護車公司因未給付24小時待命加班費，遭離職員工提告獲賠167萬元。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>一名救護車公司的離職員工因工作期間24小時待命卻未獲得相對應的加班費，憤而向公司提起訴訟。經法院審理後，判決該救護車公司敗訴，須賠償離職員工新台幣167萬元。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：相關醫療運輸、保全及客運等排班產業的基層員工將提高法遵意識，可能引發一波檢視待命工時與加班費的申訴潮；資方則會開始盤點現行班表以降低違法風險。(b) 中長期影響：企業人事成本顯著上升，迫使排班與薪酬制度必須全面合規，進而改變傳統依賴長時間待命卻未給付合理薪資的人力調度模式。(c) 受影響的對象或層面：政策法規面臨更嚴格的勞檢與司法檢驗，對勞方屬利多，對高度依賴待命人力的服務業則為增加營運成本的利空。</p>
+          <p><b>接下來該觀察：</b>後續是否會有更多同業員工依此案例提起集體訴訟，以及勞動主管機關是否針對待命工時發布更明確的解釋令。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LaFdLaTg3cUY4OTg3cFc2aUY4Z2ZLQUcwTkMxQ011eVI2RC1SYTg3WlM5UlBRZU9SX1dMZURlS0lXUDRMY002V1dZMnJrZlVs0gFWQVVfeXFMT3p6WW5lYmZ4UkU3TU03cDJ0MDVseWd6QWRvUnZ4cHNRYm1mMW5fQ3BFdm15NGpFS1RoTHM1N0VYRXlocnZ6WHFESFF4VXBiamUtTi1RSnc?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>經濟日報報導勞退提繳調高政策，預計使135萬人受惠</h3>
+          <div class="meta">Google News - 勞基法(限定媒體)</div>
+          <p>勞退提繳金額調高，共有135萬勞工受惠。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>根據經濟日報報導，勞退提繳金額將進行調高，此項政策調整預計將使135萬人受惠。詳細的提繳級距與實施細節依官方公告為準。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，企業人資與財務部門需重新檢視薪資結構與勞退提繳級距，並調整薪酬計算系統，人事成本將面臨微幅上升的壓力。(b) 中長期影響：半年到一年後，這項調整將促使企業更精確地評估整體人事預算，並可能影響勞工對於整體薪酬福利滿意度的評估標準。(c) 受影響的對象或層面：直接影響涵蓋政策法規層面的勞動合規要求、企業的人力資源成本（利空），以及135萬受惠勞工的退休金帳戶累積額（利多）。</p>
+          <p><b>接下來該觀察：</b>觀察後續勞退提繳級距的具體調整細節以及企業人資系統的實際因應作法。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISmQwQ09KZENSdkRxNkJmRGxYMVBRTHJOUXJyZC1FNkJabjNzUWRFSndRZFZHTVRSWjIxcEFlQjdUMkpPZFhwZ3djcDlPNmMzd09DVEUzRVcwRU3SAWBBVV95cUxQd3FWWDliYTlGUlVmdlljV1M2RXFEeVVXeDM1MjlVeHlZVTJ0S2NvQ2Jlb1JISXpfOFNOdXQyZkJBeEEtUGFDOGRmak5qVHVROUFCRlZlQlNtZTdhRmxsXzk?oc=5" target="_blank" rel="noopener">Google News - 勞基法(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人工智慧與科技</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>行政院長卓榮泰宣布：未來10年將投入千億美元推動2GW算力設施</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>行政院長卓榮泰宣布推動10年千億美元公私協力建置2GW算力設施。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>行政院長卓榮泰公開表示，台灣將在未來10年透過公私協力模式，投入千億美元推動2GW（gigawatt）的算力設施建設。此項政策旨在強化台灣整體的數位基礎建設與AI發展能力。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，相關伺服器、散熱、電力供應與半導體供應鏈廠商將開始關注政策細節與預算編列，市場對AI基礎建設概念股的關注度將持續升溫。(b) 中長期影響：半年到一年後，隨著公私協力計畫的推進，具體標案與建置時程將陸續落地，進一步帶動國內外科技大廠在台投資與技術合作。(c) 受影響的對象或層面：科技硬體供應鏈與半導體產業將迎來明確利多；同時，高耗能的算力設施也將對台灣的能源政策與電力供應帶來結構性挑戰與檢視。</p>
+          <p><b>接下來該觀察：</b>後續政策的具體預算編列、執行時程表以及參與的公私部門合作夥伴名單。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lQTA0Y0FlTG1LOTN1YmwycFpmUWxreHJIbnE4N1BmbUdsQlNPeXh0OXUwOXI3RTFHcTJXSk9vWi1UamZnNUFCeENUZ3YwNnpWRGREQTgyd3FTWndMUUxJ?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>AI資安攻防戰升溫，台灣工業電腦廠迎來設備換機商機</h3>
+          <div class="meta">自由時報即時新聞</div>
+          <p>AI時代驅動企業汰換資安設備，邊緣AI應用商機帶動台灣工業電腦廠發展。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>全球網路攻擊與資安防禦進入AI時代，促使企業加速汰換既有網路安全設備。資安防護範圍從傳統網路邊界延伸至各個運算節點，進一步點燃邊緣人工智慧（Edge AI）的應用商機。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台灣工業電腦廠與網通硬體供應商將率先感受到客戶詢問度與訂單試探的增加，相關概念股的市場關注度短期內會明顯升溫。(b) 中長期影響：半年到一年後，隨著企業實際編列預算並落地部署邊緣AI資安設備，相關硬體廠的營收與出貨量將迎來實質成長。(c) 受影響的對象或層面：產業與供應鏈層面獲得明確利多，台灣工業電腦製造商與零組件供應商將直接受惠於換機潮與規格升級，市場信心偏向正面。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察工業電腦廠相關邊緣AI資安產品的實際出貨數據與營收轉化率。</p>
+          <p class="sources-line">原文連結：<a href="https://ec.ltn.com.tw/article/breakingnews/5670464" target="_blank" rel="noopener">自由時報即時新聞</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>市場與總體經濟</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>台股單週重挫10.13%創全球最慘跌幅，投信法人呼籲震盪後市不需過度悲觀</h3>
+          <div class="meta">Google News - 台股(限定媒體)</div>
+          <p>台股本週大跌10.13%為全球表現最差，投信認為震盪後市仍不悲觀。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>台股在過去一週內重挫10.13%，跌幅居全球股市之冠。投信法人針對此波劇烈震盪發表看法，表示後市展望仍然不悲觀。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，一般散戶與槓桿融資族群將面臨嚴重的斷頭與虧損壓力，市場恐慌情緒擴散，台股與費城半導體指數連動的相關持股可能持續承受籌碼凌亂的賣壓。(b) 中長期影響：如果國際總經環境與半導體基本面未受結構性破壞，半年到一年後股市有望在消化籌碼後逐漸築底回穩，但這取決於全球科技需求與資金流向是否反轉。(c) 受影響的對象與層面：市場信心與終端投資人遭受直接利空打擊，面臨資產縮水風險；對於台股供應鏈與機構法人而言，則需重新評估風險控管與持股部位。</p>
+          <p><b>接下來該觀察：</b>接下來應密切觀察成交量變化、三大法人買賣超動向以及費城半導體指數的止跌訊號。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GclFzNmNfT0QwOHE5LXFPcWk2dG5jZGFFVS1UakgtZklCRlp4VmpuYTktaWJ2aWdBMElaN1FJaEt0YVhzak5WenhYd1lMczljWnNaQnE5M04?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>台股單週重挫10.13%創全球最慘跌幅，投信法人對震盪後市維持不悲觀態度</h3>
+          <div class="meta">自由時報即時新聞</div>
+          <p>台股因AI融資疑慮等利空夾擊，單週大跌逾四千點創全球最慘，投信稱後市不悲觀。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>台股遭逢空襲警報，一週內慘跌10.13%共下挫4,149.07點，收在36,814點，成為全球股市跌幅最嚴重的市場。主因是人工智慧（AI）融資疑慮再起等多重利空夾擊所致。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，融資維持率偏低的投資人將面臨斷頭與追繳壓力，散戶與高槓桿操作者的資金流動性將遭受直接衝擊。(b) 中長期影響：半年到一年後，若AI產業基本面持續成長且融資籌碼沉澱完畢，股市有望重回基本面軌道；反之若AI泡沫疑慮擴大，將拖累整體科技股評價修正。(c) 受影響對象或層面：市場信心與台股資本市場流動性將承受強烈利空打擊，直接牽動投資人的資產配置與風險偏好。</p>
+          <p><b>接下來該觀察：</b>觀察AI融資餘額的變化以及台股大盤指數能否有效止跌回穩。</p>
+          <p class="sources-line">原文連結：<a href="https://ec.ltn.com.tw/article/breakingnews/5671227" target="_blank" rel="noopener">自由時報即時新聞</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>世界大事</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>烏克蘭與俄羅斯表態支持川普推動的耶誕與新年停火協議</h3>
+          <div class="meta">BBC World News(BBC國際新聞)</div>
+          <p>普丁與澤倫斯基分別與川普通話，討論換囚計畫與停火提案。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>俄羅斯總統普丁與烏克蘭總統澤倫斯基分別與美國總統當選人川普舉行通話。雙方主要針對一項計畫中的換囚行動以及停火提案進行討論。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在接下來1至3個月內，若耶誕與新年停火協議順利落實，前線戰事可能出現短暫降溫，並有助於促進雙方進行進一步的換囚與人道救援行動。 (b) 中長期影響：若此類停火嘗試能延續或為更廣泛的和平談判鋪路，半年到一年後可能緩解歐洲地區的能源與通膨壓力，並重塑全球地緣政治風險評估。 (c) 受影響的對象或層面：全球金融市場信心（特別是歐洲股市與能源期貨）將受到正面激勵（偏利多），而國防軍工產業則可能因停火預期而面臨市場觀望（偏利空）；同時，全球供應鏈的物流與原物料價格波動也有望獲得一定程度的平穩。</p>
+          <p><b>接下來該觀察：</b>觀察耶誕與新年期間停火協議是否能實際執行，以及美俄烏三方後續是否有進一步的和平談判日程。</p>
+          <p class="sources-line">原文連結：<a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC World News(BBC國際新聞)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>加薩醫生從以色列空襲中遇難的母親體內成功接生嬰兒</h3>
+          <div class="meta">BBC World News(BBC國際新聞)</div>
+          <p>加薩地區在以色列最新空襲中，醫生成功從遇難母親腹中救出新生兒。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>以色列最新發動的空襲打破了新任總理Gadi Eisenkot上台後帶來的謹慎樂觀氛圍。在這次襲擊中，加薩的醫生成功救出了一名從被空襲殺害的母親體內剖腹產出的嬰兒。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，此類人道悲劇將持續升高國際社會對以色列新政府的人道壓力，並可能加劇區域內的仇恨與衝突報復。(b) 中長期影響：如果軍事衝突與人道危機持續延續，半年到一年後將徹底粉碎任何透過政治領導層更迭來恢復和平的期盼，導致區域局勢長期陷入僵局。(c) 受影響的對象或層面：政策法規與國際政治信心受到明顯利空衝擊，中東地緣政治風險溢價上升，對全球市場情緒與區域穩定造成負面影響。</p>
+          <p><b>接下來該觀察：</b>觀察以色列新總理Gadi Eisenkot接下來對加薩軍事行動的實質政策調整與國際外交壓力反應。</p>
+          <p class="sources-line">原文連結：<a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC World News(BBC國際新聞)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>美國參議院通過撥款法案，成功避免聯邦政府關門</h3>
+          <div class="meta">BBC World News(BBC國際新聞)</div>
+          <p>美國參議院通過撥款法案，川普確認聯邦政府將持續獲得資金運作，不會面臨關門危機。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>美國總統川普於週六證實政府將繼續獲得資金，並表示「不會有關門危機」。在此之前，美國參議院已正式通過了相關的撥款法案。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，聯邦政府各項服務與預算支出維持正常，公務部門薪資發放與經濟數據（如就業、通膨數據）將如期公布，有利於穩定金融市場信心與美股大盤的短期走勢。
+(b) 中長期影響：半年到一年後，這反映出國會與行政部門在預算僵局上的暫時妥協，但後續仍需面對常態性的財政赤字與債務上限談判，若政治協商再度破裂，類似的關門威脅將重演。
+(c) 受影響的對象或層面：市場信心與總體經濟表現獲得利多支撐，美股大盤與半導體指數等投資環境可暫時排除因政府停擺帶來的系統性風險。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察後續國會對於長期預算案的協商進展，以及聯邦政府的財政支出政策走向。</p>
+          <p class="sources-line">原文連結：<a href="https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC World News(BBC國際新聞)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>傳美國總統川普在通話中怒斥烏克蘭總統澤倫斯基，要求其直接赴莫斯科談判</h3>
+          <div class="meta">自由時報即時新聞</div>
+          <p>外媒指川普與澤倫斯基通話時發怒，指責其阻礙停火並要求赴莫斯科談判。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>英國《金融時報》引述知情官員說法，指美國總統川普在11日與烏克蘭總統澤倫斯基進行的近1小時通話中大聲斥責。川普指責澤倫斯基阻礙停火，質疑基輔當局尋求和平的意願，並多次要求澤倫斯基盡快與普廷會面談判。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，美烏外交關係可能陷入高度緊張，烏克蘭政府在國際軍援與談判立場上將承受來自美國的巨大壓力，國際金融市場也可能因地緣政治不確定性加劇而出現短暫波動。(b) 中長期影響：如果川普政府採取斷絕或大幅縮減援助的強硬手段逼談，半年到一年後可能迫使烏克蘭在不利條件下進入停火談判，進而改變歐洲安全格局與俄烏邊界現狀。(c) 受影響的對象或層面：政策法規與市場信心受到顯著影響，其中對歐洲地緣政治安全、全球能源與糧食供應鏈帶來潛在變數，對國際投資人而言則增加了全球市場信心的風險貼水。</p>
+          <p><b>接下來該觀察：</b>觀察美國對烏克蘭實際軍援政策的調整，以及美烏雙方後續的高層互動與外交動作。</p>
+          <p class="sources-line">原文連結：<a href="https://news.ltn.com.tw/news/world/breakingnews/5671240" target="_blank" rel="noopener">自由時報即時新聞</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+
+  <div class="colophon">
+    <span>每日情報 · 私人情報摘要，不對外公開發布</span>
+    <span>由 Gemini 分析生成 · 內容僅供參考</span>
+  </div>
+
+</div>
+</body>
+</html>
