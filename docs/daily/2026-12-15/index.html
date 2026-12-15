@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日情報 — 2026-12-15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F3EEE1; --paper-dark: #EAE3D0; --ink: #201D18; --ink-soft: #4A453C;
+    --rule: #C9BFA5; --accent: #7A2A28; --accent-soft: #9C6B4E;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background: var(--paper-dark); color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif; -webkit-font-smoothing:antialiased; }
+  .sheet{ max-width: 900px; margin: 0 auto; background: var(--paper);
+    padding: 40px 48px 60px; box-shadow: 0 0 40px rgba(0,0,0,0.08); }
+
+  .masthead{ text-align:center; padding-bottom: 18px; }
+  .masthead .eyebrow-line{ display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; letter-spacing:0.08em; color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 14px; }
+  .masthead h1{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 54px;
+    letter-spacing: 0.02em; margin: 4px 0 6px; line-height:1; }
+  .masthead .subtitle{ font-style: italic; color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  .masthead .rules{ border: none; border-top: 3px solid var(--ink); margin: 0 0 3px; }
+  .masthead .rules.thin{ border-top: 1px solid var(--ink); margin-bottom: 0; }
+
+  .brief-box{ margin: 26px 0 34px; padding: 20px 24px;
+    border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--paper-dark); }
+  .brief-box .label{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 13px;
+    letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+  .brief-box p{ font-size: 17px; line-height:1.75; margin:0; }
+  .brief-box p::first-letter{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 46px;
+    float:left; line-height:0.8; padding-right:8px; padding-top:4px; color: var(--accent); }
+
+  .frontpage-label{ display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .frontpage-label h2{ font-family:'Noto Serif TC', serif; font-weight:900; font-size: 16px;
+    letter-spacing:0.1em; margin:0; color: var(--ink); }
+  .frontpage-label .line{ flex:1; border-top: 2px solid var(--ink); }
+  .frontpage-label .sub{ font-size:11.5px; color:var(--ink-soft); font-style:italic; white-space:nowrap; }
+
+  .top3-block{ padding-bottom: 24px; margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+  .top3-block:last-of-type{ border-bottom: 3px double var(--ink); margin-bottom: 36px; }
+  .pill-tag{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.02em;
+    color:#fff; background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 8px; }
+  .top3-block h2{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 24px; line-height:1.4; letter-spacing:0.01em; margin: 0 0 10px; }
+  .top3-block .score{ display:inline-block; font-size:12px; color:var(--ink-soft);
+    border:1px solid var(--rule); padding:2px 8px; margin-bottom: 12px; }
+  .top3-block p{ font-size:15px; line-height:1.75; margin: 0 0 10px; }
+  .top3-block .highlight{ font-size:15px; line-height:1.7; padding-left:14px;
+    border-left: 3px solid var(--accent-soft); color: var(--ink); margin-bottom:12px; }
+  .top3-block .highlight b{ color:var(--accent); font-style:normal; }
+  .top3-block .extra b{ font-weight:600; color: var(--accent); }
+  .top3-block .sources-line{ font-size:12px; color:var(--ink-soft); margin-top:6px; }
+  .sources-line a, .article .meta a{
+    color: var(--accent-soft); text-decoration: none; border-bottom: 1px dotted var(--accent-soft);
+  }
+  .sources-line a:hover, .article .meta a:hover{ color: var(--accent); border-bottom-style: solid; }
+
+  .body-label{ text-align:center; margin: 6px 0 30px; }
+  .body-label span{ font-size:11px; letter-spacing:0.2em; color:var(--ink-soft);
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding: 4px 0; display:block; }
+
+  .category-block{ margin-bottom: 46px; }
+  .section-head{ background: var(--ink); color: var(--paper); padding: 11px 18px; margin-bottom: 20px; }
+  .section-head h2{ font-family:'Noto Serif TC', serif; font-weight:700; font-size: 20px;
+    letter-spacing: 0.1em; margin:0; }
+
+  .article-columns{ column-count: 2; column-gap: 34px; column-rule: 1px solid var(--rule); }
+  .article{ break-inside: avoid; margin-bottom: 20px; }
+  .article summary{ list-style:none; cursor:pointer; position:relative; padding-right:22px; }
+  .article summary::-webkit-details-marker{ display:none; }
+  .article summary::after{ content:"展開 ＋"; position:absolute; right:0; top:2px;
+    font-size:11px; color:var(--accent); white-space:nowrap; }
+  .article[open] summary::after{ content:"收合 －"; }
+  .article h3{ font-family:'Noto Sans TC', sans-serif; font-weight:700; font-size: 16px; line-height:1.5; letter-spacing:0.01em; margin: 0 22px 5px 0; }
+  .article .meta{ font-size: 11px; color: var(--ink-soft); margin-bottom: 7px; }
+  .article summary p{ font-size: 13.5px; line-height:1.6; margin: 0 0 10px; color: var(--ink-soft); }
+  .article .expand-body{ margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+  .article .expand-body p{ font-size: 13.5px; line-height:1.65; margin: 0 0 8px; }
+  .article .expand-body b{ color: var(--accent); font-weight:600; }
+  .article .keywords{ font-size:11.5px; color:var(--ink-soft); margin-top:6px; }
+
+  .colophon{ margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--ink);
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--ink-soft); }
+
+  @media (max-width: 720px){
+    .sheet{ padding: 26px 20px 40px; } .masthead h1{ font-size: 38px; }
+    .article-columns{ column-count:1; } .colophon{ flex-direction:column; gap:4px; }
+    .frontpage-label .sub{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="eyebrow-line">
+      <span>第 001 期</span>
+      <span>PERSONAL DAILY INTELLIGENCE(每日情報)</span>
+      <span>2026年12月15日 星期二</span>
+    </div>
+    <h1>每日情報</h1>
+    <div class="subtitle">今天分析 253 則資訊，篩出 13 則值得你注意 · 預估閱讀時間 6 分鐘</div>
+    <hr class="rules"><hr class="rules thin">
+  </div>
+
+  <div class="brief-box">
+    <div class="label">今日三十秒</div>
+    <p>各位好，歡迎收看今日焦點。受AI類股與輝達重挫拖累，美股三大指數昨日跌幅達1%，費半更重挫3%，連帶使台積電ADR走跌，目前市場目光已全數轉向即將登場的G20峰會動向。不過，短線震盪不改長期樂觀，華爾街9大投行最新預測指出，儘管目前面臨利率走高與AI投資放緩的雙重考驗，但在基本面支撐下，美股在2027年仍有望實現雙位數的強勁漲幅。</p>
+  </div>
+
+  
+  <div class="frontpage-label">
+    <h2>頭版精選</h2>
+    <div class="line"></div>
+    <span class="sub">跨類別綜合評選，不重複出現於下方分類區塊</span>
+  </div>
+
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>美股收盤重挫：三大指數下跌1%，費城半導體指數大跌3%，輝達與AI概念股領跌</h2>
+    <span class="score">重要度 76 · 相關度 95</span>
+    <p>美股於收盤時三大指數同步下跌1%，其中費城半導體指數跌幅深達3%。市場主要跌勢由輝達（Nvidia）以及其他AI相關類股領跌所帶動。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台股與美股的AI供應鏈及半導體族群將承受較大的修正壓力與震盪，投資人風險意識升高。(b) 中長期影響：半年到一年後，若AI類股無法交出符合高預期的營收成長，資金可能從高本益比的AI硬體股加速輪動至防禦型或其他價值型類股。(c) 受影響對象與層面：半導體供應鏈、AI概念股及市場投資人信心將轉趨保守，屬於明顯的短線利空。</p>
+    <p class="extra"><b>接下來該觀察：</b>接下來應密切觀察費城半導體指數能否守住關鍵支撐位，以及輝達等AI領頭羊股價的後續止跌回穩訊號。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CMS1kS05QbnNCX3NjR01xOVBTYzdFTzRhLUVpbTlMbFJkUmVKbE9fUEdSXzdteVdUNkZXd1ZWTGJyWG0zQ3ctZThMdmhaYnR5T001YmdRY1hlQ3VR0gFiQVVfeXFMT3VMMEI3dEFRYk1mdGVQR0F6WUo1SlpIRUNhUU4wcmdOQVJITVBMcHhybE5DUEF5TXk0eGJCVFJTOVlTMXZMaGQ5eDE3LVpmTk9QNHVkU0pUYTl3Tl9VTkhpVFE?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a>、<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE01UTJ1aEczOTJXTHdiT3o4emc2VmVKVThJQTg5aFV3Q3NwUVpHRzZlVmJKMlFXNHZGRjV0S0xMbmUyeVRwNFFIbkZrVzlkdm52S2lESVZSUnZNRVQ5M2c?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>費城半導體指數跌逾3%且台積電ADR下挫，台股動向聚焦G20峰會焦點議題</h2>
+    <span class="score">重要度 64 · 相關度 95</span>
+    <p>美國費城半導體指數下跌超過3%，連帶使台積電ADR走低。同時，台股市場正密切關注即將舉行的G20峰會所觸及的相關議題。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，台股科技權值股與半導體供應鏈將承受較大的修正壓力與賣壓，投資人對高價電子股的持股信心轉趨保守。(b) 中長期影響：若半導體修正趨勢延續，將放緩市場對高科技類股的資金配置；同時G20峰會的宏觀政策若無法緩解地緣政治或貿易緊張，全球股市恐面臨更長時間的震盪整理。(c) 受影響的對象或層面：市場信心與台股/美股大盤指數呈現明顯利空壓力，半導體產業鏈的供應商股價面臨直接衝擊。</p>
+    <p class="extra"><b>接下來該觀察：</b>觀察費城半導體指數能否止跌回穩以及G20峰會釋出的具體經濟決議。</p>
+    <div class="sources-line">來源：<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FX3dlOTdHUXR5TGtXMHpKS2xlOGpBQk1sRFV2amFZYUZ0emc3Y2Z2Z290NjRRYlluM0lGVlQySVBObnNXN3JiNXZ4c0QtVlNvVFptQjBFVXFnUm51Rnc?oc=5" target="_blank" rel="noopener">Google News - 台股(限定媒體)</a></div>
+  </div>
+  
+  <div class="top3-block">
+    <span class="pill-tag">市場與總體經濟</span>
+    <h2>華爾街9大投行預測：美股2027年將擺脫AI震盪，漲幅達雙位數</h2>
+    <span class="score">重要度 57 · 相關度 95</span>
+    <p>根據金融時報報導，儘管市場擔憂美國利率走高以及人工智慧（AI）投資放緩可能終結科技類股的長年牛市，華爾街9大投行仍預測美股在2027年的漲幅將達到雙位數。</p>
+    <p class="highlight"><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，投資人將持續密切關注美國利率走勢與AI類股的資本支出數據，市場波動性可能加劇。(b) 中長期影響：半年到一年後，若AI投資回歸實質獲利驗證且利率政策明朗，資金可能重新配置至具備基本面支撐的標的，推動大盤邁向雙位數成長。(c) 受影響的對象或層面：直接影響美股市場信心與機構投資人的資產配置策略，對美股大盤與科技類股供應鏈帶來偏多但需度過震盪期的中性偏多影響。</p>
+    <p class="extra"><b>接下來該觀察：</b>接下來應密切觀察美國利率政策走向以及大型科技企業的AI投資與獲利實際落地情況。</p>
+    <div class="sources-line">來源：<a href="https://ec.ltn.com.tw/article/breakingnews/5672800" target="_blank" rel="noopener">自由時報即時新聞</a></div>
+  </div>
+  
+  
+
+  <div class="body-label"><span>以下為今日完整分類報導，不含上方頭版精選 · 點擊標題可展開完整分析</span></div>
+
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人力資源與組織管理</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>勞動部擬取消家庭雇主外籍看護空窗期限制，並將於一個月內提出具體方案</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>勞動部研擬取消家庭雇主聘僱外籍看護的空窗期限制，將於一個月內提出方案。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>勞動部針對家庭雇主聘僱外籍看護的空窗期問題，擬定取消相關限制。勞動部已承諾將在一個月內提出具體的應對方案。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，需要申請或轉換外籍看護的家庭雇主將最先感受到政策討論帶來的期待，仲介業者與相關行政部門需提前因應法規調整的作業流程。(b) 中長期影響：半年到一年後若政策正式上路，將改變國內家庭照顧人力的調配模式，有助於緩解長照家庭在看護空窗期間的照顧危機。(c) 受影響的對象與層面：此政策主要影響勞動市場中的家庭雇主、外籍看護仲介業者及需照顧失能者的家庭消費者，整體政策方向偏向利多，能有效降低民眾的照顧負擔與社會成本。</p>
+          <p><b>接下來該觀察：</b>勞動部在一個月內是否能順듯交出具體可行的政策方案及其實施細節。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oaHkycm9NWGNZLUoxczNqRXdRWE02cktmeHItNHRPZUdPazlLenlYSUVLVkxyMnhQRmpwN191Q0ZuRENoQVltNlJIN2I4Y1pfS1ludmROLUkzTWNHUEpN?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>星巴克與亞利桑那州立大學合作的「大學成就計畫」展現深遠影響力</h3>
+          <div class="meta">QSR Magazine(美國連鎖餐飲產業雜誌)</div>
+          <p>星巴克與ASU合作的大學成就計畫成效顯著，不僅提升員工留任率，更創造龐大終身經濟價值。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>根據亞利桑那州立大學（ASU）L. William Seidman研究所的最新分析，星巴克大學成就計畫（SCAP）自2015年推出以來，已培育超過18,000名畢業生，為其創造近9億美元的終身經濟價值。該計畫提供全額學費補助讓員工攻讀學位，近三分之二的畢業生表示若非此計畫將無法取得學士學位，同時有效降低參與員工的離職率。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：未來1至3個月內，星巴克在勞動力市場上的雇主品牌形象將進一步提升，吸引更多求職者應徵，且參與計畫員工的流失率可望維持在較低水準，為企業每年省下數百萬美元的人事更迭成本。(b) 中長期影響：半年到一年後，此類「學費補助結合工作」的人才發展模式可能被更多大型連鎖餐飲與零售同業效仿，作為緩解缺工危機的核心策略；同時，內部員工透過進修獲得晉升（如晉升為店經理或分區經理），將優化企業內部的升遷管道與人才梯隊。(c) 受影響的對象或層面：連鎖餐飲/零售產業的人力資源制度將受到正面激勵，朝向提供實質教育福利的「人才留用競賽」發展，對產業整體的員工福利標準與人才競爭力為利多影響。</p>
+          <p><b>接下來該觀察：</b>觀察其他大型連鎖餐飲或零售同業是否跟進推出類似的全額學費補助或高等教育合作計畫。</p>
+          <p class="sources-line">原文連結：<a href="https://www.qsrmagazine.com/news/starbucks-college-achievement-plan-reflects-on-impact/" target="_blank" rel="noopener">QSR Magazine(美國連鎖餐飲產業雜誌)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>餐飲與零售</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>連鎖餐飲Chipotle推出AI「依需求烹調」工具並任命首位AI副總裁</h3>
+          <div class="meta">QSR Magazine(美國連鎖餐飲產業雜誌)、Nation's Restaurant News(美國餐飲產業媒體)</div>
+          <p>Chipotle全面導入AI餐點預備工具，並延攬首位AI副總裁加速數位轉型。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>Chipotle Mexican Grill宣布將AI驅動的「Cook to Needs」工具全面推向全國分店，時程較原訂的2027年大幅提前。同時，該公司宣布任命Graham Ganssle為首位人工智慧與架構副總裁，負責領導企業AI策略。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在接下來1-3個月內，Chipotle全美超過4,200家分店的基層員工將直接使用該工具進行備料，首當其衝感受到手動數據輸入減少、備料精準度提升以及廚房作業流程的簡化。(b) 中長期影響：半年到一年後，若此模式成功複製，將顯著降低整體食物耗損成本、減少顧客客訴與退款率，並使店鋪經理與員工能將更多心力放在餐點品質與顧客服務上。(c) 受影響對象與層面：對「連鎖餐飲產業供應鏈」與「零售業勞動力部署」帶來明確利多，透過自動化工具優化人力結構；同時對「消費者」而言，能獲得更穩定的餐點品質與更佳的用餐體驗，提升市場對該企業營運效率的信心。</p>
+          <p><b>接下來該觀察：</b>觀察Chipotle全國分店導入「Cook to Needs」工具後的實際營運利潤率改善幅度，以及新任AI副總裁後續推出的擴展計畫。</p>
+          <p class="sources-line">原文連結：<a href="https://www.qsrmagazine.com/news/chipotle-unveils-ai-powered-cook-to-needs-tool-names-vp-of-ai/" target="_blank" rel="noopener">QSR Magazine(美國連鎖餐飲產業雜誌)</a>、<a href="https://www.nrn.com/fast-casual/chipotle-accelerates-rollout-of-ai-prep-technology" target="_blank" rel="noopener">Nation's Restaurant News(美國餐飲產業媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>超秦企業預計於明年元月上旬掛牌上市，並透過三大成長引擎推動下一波營運成長動能</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>超秦企業預計於明年一月上旬掛牌上市，啟動三大成長引擎衝刺。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>超秦企業預計在明年元月上旬正式掛牌上市。該公司將透過三大成長引擎來拼下一波成長動能。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在掛牌前後的1-3個月內，資本市場投資人與同業將高度聚焦其公開發行後的資金運用效益與蜜月期股價表現。(b) 中長期影響：半年到一年後，若其三大成長引擎奏效，將帶動營收規模擴張，並可能引發其他餐飲零售同業跟進尋求資本市場融資。(c) 受影響對象與層面：產業/供應鏈與市場信心面受此利多消息激發，有助於提升投資人對餐飲零售類股的關注度。</p>
+          <p><b>接下來該觀察：</b>觀察超秦掛牌當月的股價表現、實際上市承銷價以及後續公布的營收成長數據。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLTURvUXRwbmtpU3NGcDR0cXg2dGpmSU52VjNWRlpwTUNtSE4wTmkwZF91Y2JhaTJuVWhhODJHVEJIN2RlX0V2YXNlM0VuYWFvSkR5R09wbHY?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>全家餐飲計畫明年擴展八至十家新店，並看好豊島拉麵展店潛力</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>全家餐飲預計明年展店8至10家，並看好豊島拉麵發展潛力。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>全家餐飲公布明年的展店計畫，預計將新增八至十家分店。同時，公司特別看好旗下豊島拉麵未來的展店潛力，認為其發展性不亞於大戶屋。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，全家餐飲將加速新店籌備與人才招募，相關餐飲服務業基層與管理職缺將隨之增加。(b) 中長期影響：半年到一年後，隨著8至10家新店陸續開幕及豊島拉麵規模化展店，將挹注實質營收成長，並驗證其多品牌複製的獲利能力。(c) 受影響對象與層面：對產業/供應鏈而言為利多，帶動餐飲設備與食材供應商需求；對餐飲零售業市場信心具正面支撐作用。</p>
+          <p><b>接下來該觀察：</b>觀察全家餐飲明年實際展店進度以及豊島拉麵單店營收表現。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QN09YMHAtdVpraFJnX0UxNENuRVlnajlaVXo4N3N6cmNJNF9ya2lpRlFhbEdPWUpsMjlLa0dGLXBWby1PZjRPUVlLWUNXa1pN0gFWQVVfeXFMT2VGamZuNENieC1FTFYtdTdhQXhhQTNlQjJpYVA1eENJSXhrem10Z0k2eHFQZ256aG14Q0hYSDd3SzlON2NDV3I3ekVCSUFVemVURjA0YXc?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>人工智慧與科技</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>OpenAI推出全新功能「Skydive」，讓ChatGPT即時檢視並操作Mac電腦</h3>
+          <div class="meta">OpenAI News(OpenAI官方新聞)、TechCrunch(美國科技媒體)、The Verge(美國科技媒體)</div>
+          <p>OpenAI推出Skydive功能，讓ChatGPT能以文字或語音指令即時看見並操作Mac。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>OpenAI發表名為Skydive的新功能，允許ChatGPT即時看見並操作使用者的Mac電腦。使用者可以透過打字或語音給予指令，並在ChatGPT運作時進行引導。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：開發者與科技早期採用者將在1-3個月內開始測試Skydive的自動化操作極限，帶來工作流程效率的短期衝擊。(b) 中長期影響：半年到一年後，這類OS級別的AI Agent可能改變軟體操作習慣，使大量重複性行政與電腦操作自動化，進一步衝擊企業內部行政與人力資源作業流程。(c) 受影響對象與層面：消費者與知識工作者的日常電腦操作方式將轉向利多，企業行政與HR作業流程面臨自動化轉型的利多與重組壓力，同時科技產業的軟體工具供應鏈將加速競逐作業系統級Agent的整合。</p>
+          <p><b>接下來該觀察：</b>觀察使用者對Skydive的實際黏著度、安全性與隱私權疑慮的市場反應，以及蘋果等作業系統商的後續防禦或整合動作。</p>
+          <p class="sources-line">原文連結：<a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">OpenAI News(OpenAI官方新聞)</a>、<a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a>、<a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" target="_blank" rel="noopener">The Verge(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>Google推出全新的Gemini agent，正式進軍代理工具市場</h3>
+          <div class="meta">TechCrunch(美國科技媒體)、The Verge(美國科技媒體)</div>
+          <p>Google向美國、加拿大、澳洲與南韓用戶推出全新Gemini agent。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>Google正式向美國、加拿大、澳洲和南韓的使用者推出全新的Gemini agent。這款產品被定位為與Muse和Instinct等競爭對手相抗衡的工具。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：在接下來1-3個月內，美國、加拿大、澳洲與南韓的使用者與企業將開始試用這款工具，帶動市場對Google AI服務的關注，並對競爭對手產生直接的市場壓力。(b) 中長期影響：半年到一年後，若該產品普及，將迫使其他科技大廠加速推出或優化自身的AI Agent產品，推動工作與日常自動化工具的滲透率。(c) 受影響的對象或層面：終端消費者與軟體產業供應鏈將受到直接影響，對AI軟體開發商構成競爭壓力（偏利空），但對整體AI自動化應用普及則是利多。</p>
+          <p><b>接下來該觀察：</b>觀察其他市場的開放時程以及競爭對手（如Muse和Instinct）的實際回應與市佔率變化。</p>
+          <p class="sources-line">原文連結：<a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank" rel="noopener">TechCrunch(美國科技媒體)</a>、<a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent" target="_blank" rel="noopener">The Verge(美國科技媒體)</a></p>
+        </div>
+      </details>
+      
+      <details class="article">
+        <summary>
+          <h3>築智科技運用AI將營造業圖面轉化為施工模型，打造數位營建新流程</h3>
+          <div class="meta">Google News - 餐飲業(限定媒體)</div>
+          <p>築智科技導入AI技術至營造業，優化從設計圖面到施工模型的數位化流程。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>築智科技將AI技術導入營造業，協助將傳統圖面轉化為施工模型。此舉旨在打造數位營建的新作業流程。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：建築事務所與營建工程團隊將率先接觸相關AI工具，開始評估圖面轉換自動化的導入可行性。(b) 中長期影響：半年到一年後，若此流程標準化，將大幅縮短營建前置作業時間並降低施工錯誤率。(c) 受影響的對象或層面：營建產業供應鏈的數位化程度將提升，對相關科技服務商屬利多，而對傳統繪圖與工程管理人員則帶來工作流程轉型的挑戰。</p>
+          <p><b>接下來該觀察：</b>觀察該AI工具在實際營建專案中的導入案例與客戶導入後的實際效率提升數據。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZGVMTjR5YXlzWjNHVi1QN1dzdzJIVWVCVGFaUURsbnV3OVFsNy1palFuYnV4N2FBZW4zakY3Z21jZGJJVDRfTTZEbWN1QlN0cjRlOXlINTJvdw?oc=5" target="_blank" rel="noopener">Google News - 餐飲業(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>市場與總體經濟</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>專家警告：AI晶片抵押融資規模高達7.7兆元，景氣反轉恐引發市場風險</h3>
+          <div class="meta">Google News - 國際焦點(限定媒體)</div>
+          <p>AI晶片抵押融資規模突破7.7兆元，專家警告若景氣反轉將帶來潛在風險。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>市場上以AI晶片作為抵押的融資金額已達到7.7兆元。對此現象，專家公開警告若未來景氣發生反轉，恐將釀成嚴重的金融與市場風險。</p>
+          <p><b>可能造成的影響：</b>(a) 短期影響：接下來1-3個月內，市場對AI硬體投資的資金鏈與流動性將更加敏感，金融機構與借款企業會重新檢視抵押品的估值風險。(b) 中長期影響：半年到一年後若AI營利不如預期導致景氣反轉，將迫使企業拋售晶片或面臨債務違約，進而衝擊資本市場與半導體供應鏈。(c) 受影響的對象或層面：影響層面涵蓋半導體供應鏈、資本市場信心與金融借貸機構，整體方向偏向潛在利空。</p>
+          <p><b>接下來該觀察：</b>觀察AI晶片抵押融資的違約率、貸放利率變化以及費城半導體指數的走勢表現。</p>
+          <p class="sources-line">原文連結：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE94blB6d0lQQTNRRnVjRjVQU1hmMEtDUk9xc1VPMEppRUxoV3Bod0ZkLWZ0M255czhoMVZtS083ejg5MUZlZllQc3V0XzJKM1hvd3JIOTBKUHZXbTZFYXRr?oc=5" target="_blank" rel="noopener">Google News - 國際焦點(限定媒體)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+  
+  <div class="category-block">
+    <div class="section-head"><h2>世界大事</h2></div>
+    <div class="article-columns">
+      
+      <details class="article">
+        <summary>
+          <h3>普丁透過視訊向G20表示烏克蘭戰爭並非侵略，伯恩漢姆則敦促其「立即停止殺戮」</h3>
+          <div class="meta">BBC World News(BBC國際新聞)</div>
+          <p>普丁在G20視訊會議中否認烏克蘭戰爭為侵略並抨擊西方制裁，英國官員則呼籲立即停止殺戮。</p>
+        </summary>
+        <div class="expand-body">
+          <p><b>發生什麼事：</b>俄羅斯總統普丁透過視訊連線參與G20領袖峰會，發言堅稱烏克蘭戰爭並非侵略，同時強烈抨擊西方國家對俄羅斯的經濟制裁。對此，英國官員伯恩漢姆在會議中敦促普丁「立即停止殺戮」。</p>
+          <p><b>可能造成的影響：</b>短期內（1-3個月），此外交表態僵局將持續壓抑全球地緣政治風險降溫的期待，對於依賴原物料供應的歐洲與全球市場信心維持中性偏空影響。中長期來看（半年至一年），若俄烏衝突因立場分歧而無限期拖延，將持續牽動全球能源與糧食供應鏈的穩定性，並加劇西方與俄羅斯陣營的經濟對抗法規。整體而言，這將對全球總體經濟的市場信心、跨國供應鏈成本以及各國政策法規（如制裁措施）帶來持續的動盪與不確定性。</p>
+          <p><b>接下來該觀察：</b>接下來應觀察G20各國領袖對此發言的後續外交表態，以及西方陣營是否會進一步擴大對俄羅斯的經濟制裁措施。</p>
+          <p class="sources-line">原文連結：<a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">BBC World News(BBC國際新聞)</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+  
+  
+
+  <div class="colophon">
+    <span>每日情報 · 私人情報摘要，不對外公開發布</span>
+    <span>由 Gemini 分析生成 · 內容僅供參考</span>
+  </div>
+
+</div>
+</body>
+</html>
